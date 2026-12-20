@@ -1,0 +1,60 @@
+\chapter{代詞}
+\label{ch:pronouns}
+
+代詞係封閉詞類，預設政策仍然將佢哋留喺漢字。標註佢哋，係等代詞後面嘅 嘅
+係領屬，亦等想將代詞寫成 Jyutcitzi 嘅人可以開呢個範疇。\mysec{5}
+
+\section{人稱代詞}
+\mysec{5.1}
+
+單數代詞係 我、你、佢。複數加 哋：我哋、你哋、佢哋。人哋 係「其他人」。
+呢啲係單一個詞。哋 唔會剝出嚟自己轉換。
+
+\begin{enginebox}
+範疇 \texttt{pronoun} 預設係關。我食咗飯 入面只改 咗。分析仍然喺 我 上面
+報告 \engine{PRO-ngo}，\texttt{convert} 係 false。
+\end{enginebox}
+
+\input{../english/chapters-grammar/generated/lex-pronoun.tex}
+\input{../english/chapters-grammar/generated/ex-pronouns.tex}
+
+\subsection{有生、無生同填位嘅 佢}
+\mysec{5.1.1}
+
+佢 指人又指物，亦可以做虛主語。呢啲全部係同一個詞庫條目 \engine{PRO-keoi}，
+\textit{keoi5}。我哋唔將虛位拆成另一條規則。字同音節都一樣，如果開咗代詞，
+轉換器拼出嚟都會一樣。
+
+\subsection{省去嘅代詞}
+\mysec{5.1.2}
+
+主語同賓語可以隨便省去。分析器唔補返佢哋。一句由動詞開頭仍然係一句，
+佢嘅體標記仍然係體標記。
+
+\section{反身}
+\mysec{5.2}
+
+\subsection{自己}
+\mysec{5.2.1}
+
+自己 喺詞庫入面係代詞，\engine{PRO-zigei}。佢可以係強調同位語，又可以係
+真正嘅反身。我哋唔試圖決定係邊種。預設唔轉換。
+
+\subsection{代詞加 自己}
+\mysec{5.2.2}
+
+我自己 可以係一個詞或者兩個，視乎切分器。如果係兩個詞，每個都係代詞。
+如果係一個，成串留做實詞，除非佢剛好對上一個條目。我哋冇 我自己 嘅合併
+條目，所以單獨一截 我自己 係實詞。呢個係保守做法：我哋寧願漏一個代詞標註，
+都唔好轉換一個名嘅一半。
+
+\subsection{反身嘅句法}
+\mysec{5.2.3}
+
+反身需要子句入面有先行語。引擎唔搵先行語。拼法冇嘢依賴佢。
+
+\section{相互}
+\mysec{5.3}
+
+大家 涵蓋「每一個人」同部分相互用法。佢係 \engine{PRO-daaigaa}。冇獨立嘅
+相互助詞要轉換。

@@ -2,11 +2,13 @@
 
 An English grammar of spoken Hong Kong Cantonese, arranged on the chapter plan of Matthews and Yip, and a Python engine that spaces Cantonese and writes grammatical particles in Jyutcitzi. Content words stay in Chinese characters.
 
-The explanations and examples are original. Section numbers point at Matthews and Yip so a rule can be cited. The scan in `materials/` is local only and is not part of the git history.
+The grammar is [`pristine/english/`](pristine/english/). [`pristine/cantonese/`](pristine/cantonese/) is the same kind of book skeleton, with the chapter files still empty. The converter lives in `engine/`.
+
+The explanations and examples are original. Section numbers point at Matthews and Yip so a rule can be cited. The scan in `pristine/english/materials/` is local only and is not part of the git history.
 
 ## Engine
 
-The engine lives in `engine/` and can be lifted out later. `jczspec` is read from the sibling checkout `jcz-grand-migration`.
+`jczspec` is read from the sibling checkout `jcz-grand-migration`.
 
 ```bash
 cd engine
@@ -22,18 +24,19 @@ uv run pytest
 
 `johab` (the default) is the composed block. `johab_linear` is the same letters in a row.
 
-Spacing the older chapter files, without converting anything:
+To space particular LaTeX files:
 
 ```bash
-python3 tools/canto_space.py
+python3 tools/canto_space.py path/to/chapter.tex
 ```
 
 ## Book
 
-Tables and examples are generated from the lexicon:
+Tables and examples are generated from the lexicon, then the grammar is compiled from its own directory:
 
 ```bash
 uv run --project engine python tools/gen_tables.py
+cd pristine/english
 xelatex jcz-grammar.tex
 ```
 

@@ -1,0 +1,177 @@
+\chapter{Questions}
+\label{ch:questions}
+
+Questions are formed with particles, with A-not-A, with wh-words, and with
+intonation. Particles and the negator 未 are converted. Wh-words are tagged
+and, by default, not converted. \mysec{17}
+
+\begin{enginebox}
+\engine{SFP-me} is clause-final 咩, \textit{me1}, and is converted.
+\engine{WH-me} is 咩 before a noun, \textit{mat1}, and is not converted.
+The other \engine{WH-bingo} through \engine{WH-geido} entries are tagged
+and left in characters. \engine{NEG-m}, \engine{NEG-mei}, \engine{NEG-mou},
+and \engine{NEG-mai} inside A-not-A and tag questions are converted.
+\end{enginebox}
+
+\section{Yes/no questions}
+\mysec{17.1}
+
+\subsection{Particle questions}
+\mysec{17.1.1}
+
+咩 at the end of a clause is a question particle, \engine{SFP-me},
+\textit{me1}. Other final particles can also make a question in context,
+especially 啊. They keep their own rule ids from
+Chapter~\ref{ch:particles}. The rise in pitch is intonation, not a new
+entry.
+
+\subsection{A-not-A}
+\mysec{17.1.2}
+
+A-not-A reduplicates the verb around 唔: 食唔食, 係唔係. 唔 is
+\engine{NEG-m}. The two copies of the verb are content. If the segmenter
+returns the whole pattern as one chunk, we may only see the negator when
+it is peeled as a prefix on an adjectival stem. Verbal A-not-A is therefore
+less regular than adjectival 唔. The negator is converted whenever it is
+visible as a morpheme.
+
+\subsection{Copular questions}
+\mysec{17.1.3}
+
+係唔係 is the A-not-A form of the copula. Each visible 係 is
+\engine{COP-hai}, and 唔 is \engine{NEG-m}.
+
+\subsection{Perfective questions with 未}
+\mysec{17.1.4}
+
+食咗飯未 asks whether the event has happened yet. 咗 is \engine{ASP-zo}
+and 未 is \engine{NEG-mei}. Both are converted. The verb and the object
+are not.
+
+\subsection{Existential questions}
+\mysec{17.1.5}
+
+有冇 is the A-not-A form of 有. 冇 is \engine{NEG-mou}. 有 is content.
+
+\subsection{Tag questions}
+\mysec{17.1.6}
+
+係咪 and 好冇 function as tags. 咪 is \engine{NEG-mai}. 係 before it is
+the copula when it is its own word. The tag does not change the particles
+inside the host clause.
+
+\subsection{Intonation and echo questions}
+\mysec{17.1.7}
+
+An echo question can repeat a phrase with a rise and no particle. We do not
+add a particle that was not written. Intonation is not in the character
+string.
+
+\subsection{Answers}
+\mysec{17.1.8}
+
+Answers use 係, 唔係, 有, 冇, and sentence particles. The same rules apply
+as in statements. There is no answer-morpheme.
+
+\subsection{Replies to negative questions}
+\mysec{17.1.9}
+
+Cantonese answers a negative question with the verb or the negator that
+matches the facts, not with an English-style ``yes'' that affirms the
+negation. The engine spells whatever morphemes are present. It does not
+interpret the answer.
+
+\section{Alternative questions}
+\mysec{17.2}
+
+定 between two alternatives is content. Each alternative can be a full
+clause with its own particles.
+
+\section{Wh-questions}
+\mysec{17.3}
+
+Wh-words stay in place. They are not fronted by the grammar, and the engine
+does not move them. They are category \texttt{question}. The default policy
+does not convert them, so a sentence full of 邊個 still shows 邊個 in
+characters. The category exists so the policy can be widened later.
+
+\input{chapters-grammar/generated/lex-question.tex}
+
+\subsection{Who}
+\mysec{17.3.1}
+
+邊個 is \engine{WH-bingo}. It is also on the segmenter's pronoun list for
+spacing, so it is one word. The conversion category is question, not
+pronoun.
+
+\subsection{What}
+\mysec{17.3.2}
+
+乜嘢 is \engine{WH-matje}. 咩 before a noun is \engine{WH-me},
+\textit{mat1}. 咩 at the end of the clause is the particle, a different
+syllable. This is the same kind of split as topic 呢 against demonstrative
+呢.
+
+\subsection{Which}
+\mysec{17.3.3}
+
+邊 plus a classifier means ``which.'' 邊 is content if it is not part of a
+listed wh-word. The classifier is tagged in the usual way and not
+converted.
+
+\subsection{Where}
+\mysec{17.3.4}
+
+邊度 is \engine{WH-bindou}. 喺邊度 contains the coverb 喺, which stays in
+characters.
+
+\subsection{When}
+\mysec{17.3.5}
+
+幾時 is \engine{WH-geisi}. Time nouns such as 今日 are content, not wh-words.
+
+\subsection{Why}
+\mysec{17.3.6}
+
+點解 is \engine{WH-dimgaai}. 做咩 can mean ``why'' as well; if it is split,
+咩 is \engine{WH-me} when it is not clause-final.
+
+\subsection{How}
+\mysec{17.3.7}
+
+點 and 點樣 are \engine{WH-dim} and \engine{WH-dimjoeng}. 點 as a verb
+``to point'' is rare as a whole word in the texts we expect. A whole-word
+點 is tagged as the question word.
+
+\subsection{How many}
+\mysec{17.3.8}
+
+幾多 is \engine{WH-geido}. 幾 before an adjective is a degree word and may
+be joined by the spacer without being converted. The listed form is the
+two-syllable word.
+
+\subsection{Fronted wh-words}
+\mysec{17.3.9}
+
+A wh-word can be a topic. 呢 after it would be the topic marker. The
+wh-word is still a question word. We do not have a special fronting rule.
+
+\section{Indirect questions}
+\mysec{17.4}
+
+An embedded question uses the same wh-words or A-not-A, often under 知 or
+問. 話 is not required. If 話 is present after a listed host, it is the
+complementizer, not a question particle.
+
+\section{Multiple questions}
+\mysec{17.5}
+
+Two wh-words in one clause are each tagged. Nothing coordinates them in the
+lexicon.
+
+\section{Exclamatory questions}
+\mysec{17.6}
+
+An exclamation may use the same final particles as a question, or 啊 and
+喎. The rule is the particle's rule. We do not add an exclamation category.
+Interjections are in the next chapter.

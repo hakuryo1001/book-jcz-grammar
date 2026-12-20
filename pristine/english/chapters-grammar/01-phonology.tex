@@ -1,0 +1,139 @@
+\chapter{Phonology}
+\label{ch:phonology}
+
+The encoder does not discover the sound of a character from first principles.
+For a particle, the lexicon supplies a Jyutping syllable, and Jyutcitzi
+spells that syllable. This chapter says what that spelling assumes, so the
+tables in later chapters have a phonological reading. \mysec{1}
+
+\section{Consonants}
+\mysec{1.1}
+
+Syllables begin with at most one initial. The stops are \textit{b p d t g k
+gw kw}, the nasals \textit{m n ng}, the fricatives and affricates \textit{f
+s h z c j}, and the approximants \textit{l w}. There is no voiced stop
+series. A zero initial is allowed: 啊 is a vowel plus a tone.
+
+\subsection{Initial consonants}
+\mysec{1.1.1}
+
+Each initial is one Jyutcitzi letter. The labialised velars \textit{gw} and
+\textit{kw} are single letters, not a stack of \textit{g} plus \textit{w}.
+That matters when a particle's onset is simple, which all of ours are.
+
+\subsection{Unreleased consonants}
+\mysec{1.1.2}
+
+Stops at the end of a syllable, \textit{-p -t -k}, are unreleased. They are
+part of the final, not a second initial. 得 \textit{dak1} is one syllable
+with a stop final, so it is one composed block, not two letters in a row
+pretending to be two syllables.
+
+\subsection{Nasals and liquids}
+\mysec{1.1.3}
+
+Initial \textit{n} and \textit{l} are distinct in the citation forms we pin,
+even though many Hong Kong speakers merge them. We do not rewrite a
+particle twice, once for each pronunciation.
+
+\subsection{Syllabic nasals}
+\mysec{1.1.4}
+
+唔 is the syllabic nasal \textit{m4}. It is a whole syllable with no vowel
+letter in the ordinary sense, and the encoder still accepts it as one
+block. 五 is the other common syllabic nasal; it is a content word and is
+not converted.
+
+\section{Vowels}
+\mysec{1.2}
+
+The vowels that appear in particles are the ordinary ones: \textit{aa a e i
+o u oe eo yu}. Length is contrastive. 吓 \textit{haa5} and a hypothetical
+\textit{ha5} are different syllables.
+
+\subsection{Vowel quality}
+\mysec{1.2.1}
+
+We do not collapse \textit{aa} and \textit{a}. 㗎 is \textit{gaa3}. A short
+\textit{a} would be a different particle, and we would list it separately
+if we encoded it.
+
+\subsection{Vowel length}
+\mysec{1.2.2}
+
+Length is written in the romanization by the choice of vowel symbol
+(\textit{aa} against \textit{a}), and in Jyutcitzi by the choice of final
+letter. The tone digit does not carry length.
+
+\subsection{Diphthongs}
+\mysec{1.2.3}
+
+Particles such as 喎 \textit{wo3} and 喇 \textit{laa3} may contain a glide.
+The glide is inside the final. One particle is still one syllable and one
+block.
+
+\section{Syllable structure}
+\mysec{1.3}
+
+A Cantonese syllable is an initial, a final, and a tone. Grammatical
+particles in this book are one syllable, except a few compounds we treat as
+two syllables in one morpheme: 出嚟 is \textit{ceot1 lei4}, 嚟講 is
+\textit{lei4 gong2}, 之嘛 is \textit{zi1 maa3}. Each syllable becomes one
+block, and the blocks sit next to each other.
+
+\subsection{Initials and finals}
+\mysec{1.3.1}
+
+The encoder's preferred parse is the one with the longest final. That is
+the parse we use for every lexicon reading. We do not search for a cleverer
+decomposition of a particle.
+
+\section{Tone}
+\mysec{1.4}
+
+There are six citation tones, written 1--6. Entering tones, the ones on
+syllables that end in \textit{-p -t -k}, are not a seventh series in
+Jyutping: 得 is tone 1, \textit{dak1}. In the composed and linear spellings
+the tone is a combining mark after the letters.
+
+\subsection{The basic tones}
+\mysec{1.4.1}
+
+High level or high falling is 1, high rising is 2, mid level is 3, low
+falling is 4, low rising is 5, low level is 6. 咗 is tone 2. 嘅 is tone 3.
+係 is tone 6. These digits are part of the lexicon entry, not something the
+tagger guesses from the character.
+
+\subsection{Tone change}
+\mysec{1.4.2}
+
+Cantonese has a changed tone, often a rising tone on a familiar or
+diminutive form. Sentence particles also ride on intonation, so the pitch
+heard in a recording may not match the citation digit. We still encode the
+citation digit. A later pass can attach a different tone mark if a corpus
+says the particle was said another way; the rule id stays the same.
+
+\subsection{Tone and intonation}
+\mysec{1.4.3}
+
+Intonation is not a lexical tone. A question said with a rise is still the
+same particle as the statement form if the segmenter saw the same character.
+The question particle 咩 has its own entry. A bare rise on 啊 does not create
+a new rule.
+
+\section{Variation and change}
+\mysec{1.5}
+
+\subsection{Consonants}
+\mysec{1.5.1}
+
+Mergers of \textit{n/l}, \textit{ng}/zero, and \textit{gw/g} are widespread.
+The lexicon does not store a variant for each merger. If a text writes the
+standard character, we use the standard syllable.
+
+\subsection{Tones}
+\mysec{1.5.2}
+
+Tone mergers, especially of tones 2, 5, and some of 3 and 6 in younger
+speech, are real. They do not split a rule. \engine{ASP-zo} is 咗 whether
+the speaker's rising tone is a little lower than the textbook picture.

@@ -1,0 +1,141 @@
+\chapter{Sentence particles}
+\label{ch:particles}
+
+Sentence particles are the clearest case for Jyutcitzi in this project.
+They are grammatical, they are numerous, and they are written with
+characters that do almost no other work. The default policy converts the
+whole category. \mysec{18}
+
+\begin{enginebox}
+Category \texttt{sfp} is converted. Each particle has its own rule, from
+\engine{SFP-gaa} to \engine{SFP-baa}, and a pinned reading. Topic 呢 is
+\engine{NE-topic}, not a sentence particle, and is also converted.
+Interjections that are not in the lexicon stay in characters.
+\end{enginebox}
+
+\section{The role of the particle}
+\mysec{18.1}
+
+A sentence particle does not name a thing or an action. It tells the
+listener what the speaker is doing with the clause: asserting, softening,
+marking a surprise, narrowing the claim, asking for agreement. The clause
+is complete as a proposition without the particle, and it is not complete
+as an utterance. Definitions and proofs in spoken Cantonese take particles
+too. That was the point of the earlier notes in \texttt{translation/wiki}.
+
+\subsection{Tone and intonation}
+\mysec{18.1.1}
+
+Each particle has a citation tone in the lexicon. Intonation can stretch
+it. We encode the citation tone. Two particles that share a vowel and
+differ in tone are different entries: 啦 is \textit{laa1}, 喇 is
+\textit{laa3}.
+
+\section{Syntax}
+\mysec{18.2}
+
+The particle stands at the end of the clause, after the object, before the
+punctuation. It is not placed inside a formula or inside an English
+parenthesis. The segmenter treats it as its own word. It is not joined to
+the verb the way 咗 is.
+
+\subsection{Topic particles}
+\mysec{18.2.1}
+
+呢 as a topic marker is clause-medial, not clause-final. It is category
+\texttt{topic}, rule \engine{NE-topic}, not category \texttt{sfp}. It is
+converted. It should not be stacked with the demonstrative in the same
+small phrase. 呢本書呢 is the pattern we allow: demonstrative inside the
+topic, topic marker after it. 呢本邏輯呢, with two jobs in one unseparated
+string, is something we try not to produce; the two 呢 characters are
+tagged from their own contexts.
+
+\subsection{Clause-final particles}
+\mysec{18.2.2}
+
+One clause has a final slot. The particle in that slot is category
+\texttt{sfp}. Punctuation after it is not a particle.
+
+\subsection{Combinations}
+\mysec{18.2.3}
+
+Particles stack: 㗎喇, 啫咋. If the segmenter splits them, each is its own
+rule. If it returns a known compound such as 之嘛, the compound has one
+entry, \engine{SFP-zimaa}, two syllables. We do not try to interpret the
+stack as a product of meanings inside the engine. The stack is spelled as
+the sequence of its pieces.
+
+\section{Functions}
+\mysec{18.3}
+
+The groups below follow the usual division into questions, assertions,
+commands, evidentials, affectives, and adverbial uses. A particle can sit
+in more than one group in real speech. The rule id follows the character,
+not the speech act. 喇 is \engine{SFP-laa} whether the gloss says ``change
+of state'' or something softer.
+
+\input{chapters-grammar/generated/lex-sfp.tex}
+\input{chapters-grammar/generated/ex-particles.tex}
+
+\subsection{Question particles}
+\mysec{18.3.1}
+
+咩 is the main question particle, \engine{SFP-me}. 啊 and 呀 can ask as
+well as soften. Their rules are \engine{SFP-aa} and \engine{SFP-aa4}. The
+wh-word reading of 咩 is not this section.
+
+\subsection{Assertive particles}
+\mysec{18.3.2}
+
+㗎 states and explains, \engine{SFP-gaa}. 囉 marks something as obvious,
+\engine{SFP-lo}. 噃 reminds the listener, \engine{SFP-bo}. 嘛 takes a
+proposition as shared, \engine{SFP-maa}. These are the particles a spoken
+definition wants when the writer would otherwise have produced a bare
+copula sentence.
+
+\subsection{Imperative and persuasive particles}
+\mysec{18.3.3}
+
+啦, 吖, and 罷 soften a request or a suggestion: \engine{SFP-laa1},
+\engine{SFP-aa1}, \engine{SFP-baa}. The imperative chapter describes the
+clause types. The spelling of the particle is decided here.
+
+\subsection{Evidential particles}
+\mysec{18.3.4}
+
+喎 reports news or an unexpected finding, \engine{SFP-wo}. 啩 marks
+uncertainty, \engine{SFP-gwaa}. They are not adverbs. They occupy the final
+slot.
+
+\subsection{Affective particles}
+\mysec{18.3.5}
+
+啊 and 呀 colour the utterance without adding a truth condition. They are
+still converted. A sentence that is only a name plus 啊 is still a sentence
+for the tagger.
+
+\subsection{Adverbial particles}
+\mysec{18.3.6}
+
+咋 narrows the claim to ``only this much,'' \engine{SFP-zaa}. 啫
+downplays, \engine{SFP-ze}. 添 adds one more thing, \engine{SFP-tim}. 喇
+and 嘞 mark a change of state, \engine{SFP-laa} and \engine{SFP-laak}. 之嘛
+says ``that's all it is,'' \engine{SFP-zimaa}. These are close to adverbs
+in meaning and they are particles in syntax, so they are converted with the
+other sentence particles rather than left with the content adverbs.
+
+\section{Interjections}
+\mysec{18.4}
+
+\subsection{Place-fillers}
+\mysec{18.4.1}
+
+咦, 哦, and similar fillers are not in the lexicon. They stay in
+characters. If one of them is also a sentence particle we have listed, the
+listed rule wins when the token matches.
+
+\subsection{Exclamations}
+\mysec{18.4.2}
+
+Exclamations that are not in the particle list are content. 哇 and 唉 are
+not converted. An exclamation that uses 啊 uses the ordinary particle rule.

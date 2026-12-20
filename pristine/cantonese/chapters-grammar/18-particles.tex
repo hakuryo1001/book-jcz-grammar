@@ -1,0 +1,116 @@
+\chapter{句末助詞}
+\label{ch:particles}
+
+句末助詞係呢個項目入面 Jyutcitzi 最清楚嘅情況。佢哋係語法成分，數量多，
+寫佢哋嘅字又幾乎唔做別嘅工作。預設政策轉換成個範疇。\mysec{18}
+
+\begin{enginebox}
+範疇 \texttt{sfp} 會轉換。每個助詞有自己嘅規則，由 \engine{SFP-gaa} 到
+\engine{SFP-baa}，同一個釘死嘅讀音。話題 呢 係 \engine{NE-topic}，唔係
+句末助詞，亦都會轉換。唔喺詞庫入面嘅嘆詞留喺漢字。
+\end{enginebox}
+
+\section{助詞嘅角色}
+\mysec{18.1}
+
+句末助詞唔命名一件事物或者一個動作。佢話畀聽者知，講者用呢個子句做緊咩：
+斷言、講軟、標意外、收窄宣稱、求同意。子句作為命題，冇助詞都完整；作為
+一句講出口嘅話，就唔完整。口語粵語入面嘅定義同證明亦都會帶助詞。呢個就係
+\texttt{translation/wiki} 入面較早筆記嘅要點。
+
+\subsection{聲調同語調}
+\mysec{18.1.1}
+
+每個助詞喺詞庫入面有一個引用調。語調可以拉長佢。我哋編碼引用調。兩個助詞
+元音相同、聲調唔同，就係唔同條目：啦 係 \textit{laa1}，喇 係 \textit{laa3}。
+
+\section{句法}
+\mysec{18.2}
+
+助詞企喺子句結尾，賓語後面、標點前面。佢唔放喺公式入面，亦唔放喺英文括號
+入面。切分器將佢當成自己一個詞。佢唔好似 咗 噉貼住動詞。
+
+\subsection{話題助詞}
+\mysec{18.2.1}
+
+呢 做話題標記係子句中間，唔係子句結尾。佢係範疇 \texttt{topic}，規則
+\engine{NE-topic}，唔係範疇 \texttt{sfp}。會轉換。佢唔應該同指示詞疊喺
+同一個細短語入面。呢本書呢 係我哋容許嘅模式：指示詞喺話題入面，話題標記
+喺後面。呢本邏輯呢，兩個工作喺一串未分開嘅字入面，係我哋盡量唔造出嚟嘅；
+兩個 呢 字由自己嘅語境嚟標。
+
+\subsection{子句結尾助詞}
+\mysec{18.2.2}
+
+一個子句有一個結尾位置。嗰個位置嘅助詞係範疇 \texttt{sfp}。後面嘅標點
+唔係助詞。
+
+\subsection{組合}
+\mysec{18.2.3}
+
+助詞可以疊：㗎喇、啫咋。如果切分器拆開，每個係自己嘅規則。如果交返嚟嘅
+係已知複合，好似 之嘛，複合有一個條目 \engine{SFP-zimaa}，兩個音節。我哋
+唔試圖喺引擎入面將疊加詮釋成意思嘅乘積。疊加按各截嘅序列嚟拼。
+
+\section{功能}
+\mysec{18.3}
+
+下面各組跟通常嘅劃分：疑問、斷言、命令、傳信、情感，同副詞用法。一個助詞
+喺真實口語入面可以坐多過一組。規則編號跟字，唔跟言語行為。喇 係
+\engine{SFP-laa}，無論釋義話「狀態改變」定係柔和啲嘅意思。
+
+\input{../english/chapters-grammar/generated/lex-sfp.tex}
+\input{../english/chapters-grammar/generated/ex-particles.tex}
+
+\subsection{疑問助詞}
+\mysec{18.3.1}
+
+咩 係主要疑問助詞，\engine{SFP-me}。啊 同 呀 可以問，亦可以講軟。規則係
+\engine{SFP-aa} 同 \engine{SFP-aa4}。咩 嘅疑問詞讀法唔係呢一節。
+
+\subsection{斷言助詞}
+\mysec{18.3.2}
+
+㗎 陳述同解釋，\engine{SFP-gaa}。囉 將嘢標成明顯，\engine{SFP-lo}。噃
+提醒聽者，\engine{SFP-bo}。嘛 將命題當成大家知道，\engine{SFP-maa}。寫嘅人
+如果唔係噉就只會造出一句光桿繫詞句，口語定義想要嘅就係呢啲助詞。
+
+\subsection{祈使同勸說助詞}
+\mysec{18.3.3}
+
+啦、吖 同 罷 將請求或者建議講軟：\engine{SFP-laa1}、\engine{SFP-aa1}、
+\engine{SFP-baa}。祈使章描述子句類型。助詞嘅拼法喺呢度決定。
+
+\subsection{傳信助詞}
+\mysec{18.3.4}
+
+喎 報告消息或者意外發現，\engine{SFP-wo}。啩 標唔肯定，\engine{SFP-gwaa}。
+佢哋唔係副詞。佢哋佔住結尾位置。
+
+\subsection{情感助詞}
+\mysec{18.3.5}
+
+啊 同 呀 為講出口嘅話加色，唔加真值條件。佢哋仍然轉換。一句只係名加 啊，
+對標註器仍然係一句。
+
+\subsection{副詞性助詞}
+\mysec{18.3.6}
+
+咋 將宣稱收窄到「只係咁多」，\engine{SFP-zaa}。啫 將嘢講輕，\engine{SFP-ze}。
+添 再加一樣，\engine{SFP-tim}。喇 同 嘞 標狀態改變，\engine{SFP-laa} 同
+\engine{SFP-laak}。之嘛 話「就係噉啫」，\engine{SFP-zimaa}。呢啲意思接近
+副詞，句法上係助詞，所以同其他句末助詞一齊轉換，唔留喺實詞副詞度。
+
+\section{嘆詞}
+\mysec{18.4}
+
+\subsection{填位}
+\mysec{18.4.1}
+
+咦、哦，同類似嘅填位詞唔喺詞庫入面。佢哋留喺漢字。如果其中一個亦都係我哋
+列出嚟嘅句末助詞，詞元對上嘅時候，列出嚟嘅規則贏。
+
+\subsection{感嘆}
+\mysec{18.4.2}
+
+唔喺助詞名單入面嘅感嘆係實詞。哇 同 唉 唔轉換。用 啊 嘅感嘆用普通助詞規則。

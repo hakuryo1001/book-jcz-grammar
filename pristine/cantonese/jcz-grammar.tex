@@ -1,0 +1,97 @@
+\documentclass[10pt,openany]{book}
+
+% Page geometry shared with the English edition. Fonts follow this tree:
+% BabelStone Han for colloquial Cantonese, Source Serif for Latin, and
+% Jyutcitzi Johab PMingLiU inside \jcz. The one-argument \jcz is the grammar
+% command. preamble/main.tex defines \jcz as a font family for the older
+% skeleton, which cannot take the generated examples' \jcz{...}.
+\input{preamble/page.tex}
+
+\usepackage{ctex}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{newunicodechar}
+
+\setCJKmainfont{BabelStone Han}[AutoFakeBold=1.5]
+
+% Jyutcitzi Johab faces.
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
+\setmainfont{SourceSerif4}[
+  Extension = .otf,
+  UprightFont = *-Regular,
+  ItalicFont = *-RegularIt,
+  BoldFont = *-Bold,
+  BoldItalicFont = *-BoldIt,
+  Ligatures = TeX]
+\newunicodechar{^^^^0315}{{\jczFaceMing\symbol{"0315}}}
+\xeCJKsetup{CJKspace=true}
+\XeTeXlinebreaklocale "en"
+\XeTeXlinebreakskip = 0pt plus 1pt
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}
+\AtBeginDocument{\renewcommand{\headrulewidth}{0pt}}
+
+\renewcommand{\contentsname}{目錄}
+
+\newcommand{\mysec}[1]{\textup{(Matthews \& Yip \S#1)}}
+\newcommand{\engine}[1]{\texttt{#1}}
+
+\newenvironment{jczex}{%
+  \begin{quote}\small
+}{%
+  \end{quote}%
+}
+\newenvironment{enginebox}{%
+  \begin{quote}\small\noindent\textbf{引擎.}\ %
+}{%
+  \end{quote}%
+}
+
+\begin{document}
+
+\input{chapters-grammar/00-preface.tex}
+
+\tableofcontents
+
+\input{chapters-grammar/00-introduction.tex}
+\input{chapters-grammar/01-phonology.tex}
+\input{chapters-grammar/02-word.tex}
+\input{chapters-grammar/03-categories.tex}
+\input{chapters-grammar/04-sentence.tex}
+\input{chapters-grammar/05-pronouns.tex}
+\input{chapters-grammar/06-noun.tex}
+\input{chapters-grammar/07-prepositions.tex}
+\input{chapters-grammar/08-verb.tex}
+\input{chapters-grammar/09-adjective.tex}
+\input{chapters-grammar/10-adverb.tex}
+\input{chapters-grammar/11-aspect.tex}
+\input{chapters-grammar/12-modality.tex}
+\input{chapters-grammar/13-negation.tex}
+\input{chapters-grammar/14-quantification.tex}
+\input{chapters-grammar/15-relative.tex}
+\input{chapters-grammar/16-coordination.tex}
+\input{chapters-grammar/17-questions.tex}
+\input{chapters-grammar/18-particles.tex}
+\input{chapters-grammar/19-imperative.tex}
+\input{chapters-grammar/20-conventions.tex}
+\input{chapters-grammar/21-numerals.tex}
+\input{chapters-grammar/90-engine.tex}
+
+\end{document}

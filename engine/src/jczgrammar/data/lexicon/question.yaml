@@ -1,0 +1,12 @@
+category: question
+my: "17.3"
+entries:
+  - {hanzi: 邊個, jyutping: [bin1, go3], rule_ids: [WH-bingo], gloss: "who", my: "17.3.1"}
+  - {hanzi: 咩, jyutping: mat1, rule_ids: [WH-me], gloss: "what", my: "17.3.2"}
+  - {hanzi: 乜嘢, jyutping: [mat1, je5], rule_ids: [WH-matje], gloss: "what", my: "17.3.2"}
+  - {hanzi: 邊度, jyutping: [bin1, dou6], rule_ids: [WH-bindou], gloss: "where", my: "17.3.4"}
+  - {hanzi: 幾時, jyutping: [gei2, si4], rule_ids: [WH-geisi], gloss: "when", my: "17.3.5"}
+  - {hanzi: 點解, jyutping: [dim2, gaai2], rule_ids: [WH-dimgaai], gloss: "why", my: "17.3.6"}
+  - {hanzi: 點樣, jyutping: [dim2, joeng2], rule_ids: [WH-dimjoeng], gloss: "how", my: "17.3.7"}
+  - {hanzi: 點, jyutping: dim2, rule_ids: [WH-dim], gloss: "how", my: "17.3.7"}
+  - {hanzi: 幾多, jyutping: [gei2, do1], rule_ids: [WH-geido], gloss: "how many", my: "17.3.8"}

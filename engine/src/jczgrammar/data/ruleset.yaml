@@ -1,0 +1,20 @@
+# Canonical word overrides. Longest form wins.
+# keep     = stay in characters
+# jyutping = encode with the active johab / johab_linear mode
+entries:
+  - form: 我哋
+    parts:
+      - {keep: 我}
+      - {jyutping: dei6}
+  - form: 你哋
+    parts:
+      - {keep: 你}
+      - {jyutping: dei6}
+  - form: 佢哋
+    parts:
+      - {keep: 佢}
+      - {jyutping: dei6}
+  - form: 人哋
+    parts:
+      - {keep: 人}
+      - {jyutping: dei6}

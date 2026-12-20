@@ -1,0 +1,12 @@
+category: aspect
+my: "11.2"
+entries:
+  - {hanzi: 咗, jyutping: zo2, rule_ids: [ASP-zo], gloss: "perfective", my: "11.2.4"}
+  - {hanzi: 緊, jyutping: gan2, rule_ids: [ASP-gan], gloss: "progressive", my: "11.2.2"}
+  - {hanzi: 住, jyutping: zyu6, rule_ids: [ASP-zyu], gloss: "continuous", my: "11.2.3"}
+  - {hanzi: 過, jyutping: gwo3, rule_ids: [ASP-gwo], gloss: "experiential", my: "11.2.5"}
+  - {hanzi: 埋, jyutping: maai4, rule_ids: [ASP-maai], gloss: "additive, closing", my: "11.3.3"}
+  - {hanzi: 晒, jyutping: saai3, rule_ids: [ASP-saai], gloss: "exhaustive", my: "11.3.3"}
+  - {hanzi: 開, jyutping: hoi1, rule_ids: [ASP-hoi], gloss: "away, habitual", my: "11.2.9"}
+  - {hanzi: 吓, jyutping: haa5, rule_ids: [ASP-haa], gloss: "delimitative", my: "11.2.7"}
+  - {hanzi: 親, jyutping: can1, rule_ids: [ASP-can], gloss: "adversative, whenever", my: "11.3.4"}

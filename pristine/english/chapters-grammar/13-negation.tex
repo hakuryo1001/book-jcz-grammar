@@ -1,0 +1,59 @@
+\chapter{Negation}
+\label{ch:negation}
+
+Negators are converted. The word they negate is not, unless that word is
+itself a particle or the copula. \mysec{13}
+
+\section{Lexical negation}
+\mysec{13.1}
+
+Some negative meanings are their own words. 不 is the literary negator,
+\textit{bat1}, rule \engine{NEG-bat}. It is less common in speech than 唔,
+but it appears in 不可能 and in mixed written Cantonese. When it joins an
+adjective or an auxiliary, it is converted and the stem stays.
+
+\section{Adjectival negation}
+\mysec{13.2}
+
+唔 before an adjective joins it: 唔清楚 is one word. 唔 is \engine{NEG-m},
+\textit{m4}. The adjective is content. This includes 唔 plus a degree word
+plus an adjective when the segmenter presents them as a modifier. The test
+we care about is that 唔 知道 stays two words, because 知道 is a verb, while
+唔清楚 is one word.
+
+\section{Verbal negation}
+\mysec{13.3}
+
+唔 before a verb is a separate word and is still \engine{NEG-m}. 冇 before
+a verb negates possession or a completed predicate, \engine{NEG-mou},
+\textit{mou5}. 未 is ``not yet,'' \engine{NEG-mei}, \textit{mei6}. 咪 is
+the fused negative copula or the tag-question form, \engine{NEG-mai},
+\textit{mai6}. None of these replace aspect; they stand where a negator
+stands, which is in front of the verb.
+
+\input{chapters-grammar/generated/lex-negator.tex}
+\input{chapters-grammar/generated/ex-negation.tex}
+
+\section{Indefinite negation}
+\mysec{13.4}
+
+``Not any'' is usually 唔 or 冇 plus a wh-word: 冇乜嘢, 唔去邊度. The
+negator is converted. The wh-word is category \texttt{question} and is not
+converted by default. See Chapter~\ref{ch:questions}.
+
+\section{Double negatives}
+\mysec{13.5}
+
+Two negators in one clause, as in 唔係冇, are each converted if each is a
+listed negator or the copula. The engine does not cancel them logically.
+The spelling is local.
+
+\section{Negative wh-constructions}
+\mysec{13.6}
+
+A wh-word under negation can mean an indefinite, ``anything,'' rather than
+a question. The wh-word is still tagged as a question word, and it is still
+not converted. The reading of 咩 as ``what'' is \engine{WH-me}, syllable
+\textit{mat1}, which is not the sentence-particle reading \textit{me1}.
+Position decides: before a noun, 咩 is ``what''; at the end of the clause,
+咩 is the particle.

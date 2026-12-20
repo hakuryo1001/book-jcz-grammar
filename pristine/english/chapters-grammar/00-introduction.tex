@@ -1,0 +1,76 @@
+\chapter{Introduction}
+
+\section{The language and its speakers}
+\mysec{intro}
+
+The variety described here is the Cantonese of Hong Kong: the everyday spoken
+language, not the written standard used in news prose. Speakers also live in
+Guangdong, Guangxi, Macau, and in diaspora cities. We do not try to cover
+every regional difference. When a form is common in Hong Kong speech and rare
+in print, the engine still has to recognise it, because the input is speech
+written down in characters.
+
+\section{The descriptive approach}
+\mysec{intro}
+
+A form is included because people say it, not because a textbook recommends
+it. The engine is a description of that usage. It will mark 咗 as perfective
+in 食咗 even when a more formal sentence would use a different wording. It
+will not ``correct'' the sentence.
+
+\section{Pronunciation is not a single target}
+\mysec{intro}
+
+Hong Kong Cantonese is in the middle of several well-known mergers. Some
+speakers distinguish initial \textit{n} and \textit{l}; many do not. Tone
+values shift by age and by neighbourhood. The encoder does not police this.
+It takes a pinned Jyutping reading from the lexicon. If a particle has one
+citation reading, that is the reading we spell, even when a given speaker's
+pitch is a little different.
+
+\section{Cantonese and Mandarin}
+\mysec{intro}
+
+The two languages share a writing system and a great deal of vocabulary, and
+they do not share a grammar. Aspect markers, sentence particles, classifiers,
+and word order differ in ways that matter to the parser. A Mandarin sentence
+fed to this engine will be segmented badly and will miss the particles. The
+input is assumed to be Cantonese already.
+
+\section{Spoken and written Cantonese}
+\mysec{intro}
+
+Written Cantonese uses extra characters for particles: 嘅, 咗, 喺, 冇, 啲,
+佢. Formal written Chinese uses 的, 了, 在, 沒有, 些, 他 instead. This book
+and the engine expect the spoken set. The negator 不 is recognised because it
+still appears in a few set phrases and in mixed prose, but the ordinary
+spoken negator is 唔.
+
+\section{Cantonese characters}
+\mysec{intro}
+
+The character is not the unit the parser converts. 咗 is one character and
+one grammatical morpheme. 嘅話 is two characters and one construction.
+食咗 is two characters and two morphemes, and only the second is rewritten.
+The lexicon lists forms, not an unstructured bag of characters, so that 住
+the continuous marker and 住 the verb ``to live'' can be told apart.
+
+\section{Romanization}
+\mysec{intro}
+
+Matthews and Yip use Yale romanization. This book uses Jyutping, because that
+is what the syllable encoder accepts. The tone is a digit from 1 to 6 at the
+end of the syllable: 咗 is \textit{zo2}, 係 is \textit{hai6}, 喺 is
+\textit{hai2}. A changed tone is not given a separate digit in the lexicon;
+the citation tone is the one we encode. Where a particle is a contraction,
+we pin the contracted reading: 㗎 is \textit{gaa3}, not a sequence of 嘅 plus
+啊.
+
+\section{How examples are set}
+\mysec{intro}
+
+An example has three lines. The first is the sentence with grammatical
+pieces in composed Jyutcitzi and everything else in characters. The second
+is the same sentence with those pieces in linear Jyutcitzi. The third is an
+English gloss and the rule id. Spaces in the Cantonese line are word spaces,
+the same ones the segmenter writes.

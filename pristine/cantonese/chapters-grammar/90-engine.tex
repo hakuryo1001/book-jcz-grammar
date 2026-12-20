@@ -1,0 +1,47 @@
+\chapter{轉換引擎}
+\label{ch:engine}
+
+呢章唔係 Matthews 同 Yip 計劃嘅一部分。佢係語法同 \texttt{engine/} 入面
+程式之間嘅合約。
+
+\section{轉換啲咩}
+
+一個語素會轉換，如果佢嘅範疇列喺 \texttt{data/policy.yaml}，而且詞庫有
+佢嘅 Jyutping 讀音。實詞永遠唔轉換，就算用戶加一個名叫 \texttt{content}
+嘅範疇。預設名單係：句末助詞、體標記、結構助詞、話題標記、補語標記、
+否定詞、繫詞、比較、趨向，同觀點詞尾 嚟講。
+
+代詞、指示詞、量詞、疑問詞、介動詞同方位詞會標，留喺漢字。傳
+\texttt{--categories} 就為一次運行換走預設名單。
+
+\section{規則編號係咩}
+
+規則編號命名一個決定。\engine{ASP-zo} 係「呢個語素係完成體標記」。
+\engine{NE-topic} 同 \engine{NE-dem} 係字 呢 嘅兩個決定。編號由
+\texttt{jczg parse} 印出，寫喺詞庫，又喺描述結構嗰章引用。拼合拼法依賴
+Jyutping，唔依賴編號。兩條規則可以共用一個拼法，好似經驗同比較嘅 過，
+仍然係唔同規則。
+
+\section{管線}
+
+程式遮住 LaTeX，所以數學同引用唔會被切分。佢用 PyCantonese 切粵語，有詞表
+嘅時候鎖住詞表術語，再將呢本書描述嘅助詞貼住宿主。然後為每個語素標籤。
+轉換將語素嘅字換成每個音節一塊 Jyutcitzi。空格留喺切分器放佢哋嘅地方。
+食咗 入面冇空格。
+
+預設塊係 \texttt{to\_johab}：音節嘅私用區字母拼成一個形式。
+\texttt{--mode johab\_linear} 將字母排成一行。\texttt{--segment-only}
+只分詞，唔轉換。
+
+\section{令本書同程式一齊}
+
+本書前面嘅表由詞庫生成。改完之後行 \texttt{gen\_tables.py}，然後重新編譯。
+一條規則出現喺章入面但唔喺詞庫，或者相反，就係錯誤。\texttt{engine/tests}
+入面嘅測試鎖住 呢、嘅、住、過、話 同 得 嘅語境規則。
+
+\section{將引擎拎出嚟}
+
+\texttt{engine/} 有自己嘅專案檔。對 \texttt{jczspec} 嘅依賴係一條指向
+Jyutcitzi 編碼器嘅路徑。呢個目錄嘅一份副本可以將嗰條路徑指向編碼器嘅
+儲存庫，從而變成自己嘅儲存庫。語法書可以留低。詞庫 YAML 係必須同程式碼
+一齊走嘅一件，因為程式唔讀 \LaTeX。

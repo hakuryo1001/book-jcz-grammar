@@ -1,0 +1,27 @@
+
+% *-----------------------------------------------------------------------*
+% | Fonts and typography                                                  |
+% *-----------------------------------------------------------------------*
+
+\setCJKmainfont{BabelStone Han}
+\newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = ../fonts/, Extension = .ttf]
+
+% *-----------------------------------------------------------------------*
+% | Formatting     |
+% *-----------------------------------------------------------------------*
+
+\makeatletter
+\renewcommand{\@makefntext}[1]{\jcz{\@thefnmark.} #1}
+\makeatother
+
+
+% *-----------------------------------------------------------------------*
+% | Chinese and Soochow Numerals               |
+% *-----------------------------------------------------------------------*
+
+\input{styles/numerals.tex}
+\input{styles/idc.tex}
+
+
+
+

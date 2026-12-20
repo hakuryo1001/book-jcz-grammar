@@ -1,0 +1,122 @@
+\chapter{Coordination and subordinate clauses}
+\label{ch:coord}
+
+Connectives are mostly content words. The grammatical pieces we convert in
+this area are conditional 嘅話 and the complementizer 話. \mysec{16}
+
+\begin{enginebox}
+\engine{GEWAA-cond} converts both syllables of 嘅話. \engine{WAA-comp}
+converts 話 after a verb of saying or thinking on the host list.
+\engine{WAA-lex} leaves 話 in characters when it is the noun or an
+unhosted verb. \engine{COV-tung} tags 同 and does not convert it.
+\engine{COP-hai} still converts 係 inside 但係.
+\end{enginebox}
+
+\section{Coordination}
+\mysec{16.1}
+
+同, 又, and juxtaposition coordinate phrases. 同 is also a coverb. When it
+is its own word it is tagged \engine{COV-tung} and not converted. A
+sentence particle can still end either conjunct.
+
+\subsection{Words and phrases}
+\mysec{16.1.1}
+
+Coordination inside a noun phrase does not insert 嘅. Nothing new is
+converted.
+
+\subsection{Lists}
+\mysec{16.1.2}
+
+A list may use commas or 同. Commas are punctuation. They are not given a
+rule id.
+
+\subsection{Clauses}
+\mysec{16.1.3}
+
+Two clauses joined by 但係 share the copula rule inside 但係. Each clause
+can have its own aspect and its own sentence particle.
+
+\subsection{Disjunction}
+\mysec{16.1.4}
+
+定 and 或者 mark ``or.'' They are content. A-not-A questions are a different
+construction; see Chapter~\ref{ch:questions}.
+
+\section{Subordinate clauses}
+\mysec{16.2}
+
+\subsection{Time clauses}
+\mysec{16.2.1}
+
+之前, 之後, 嘅時候 introduce time clauses. 嘅 inside 嘅時候 is structural
+if the segmenter splits it, by the ordinary 嘅 rules. 之前 and 之後 are
+content.
+
+\subsection{Reason clauses}
+\mysec{16.2.2}
+
+因為 and 所以 are content. A reason clause can end with a particle. The
+particle is a sentence particle, not part of 因為.
+
+\subsection{Purpose clauses}
+\mysec{16.2.3}
+
+為咗 and 嚟 mark purpose. 為咗 is content if it is one word. A bare 嚟 is
+not converted: the directional reading is reserved for directional
+compounds and for 嚟 inside 出嚟. Purpose 嚟 stays in characters. This is
+deliberate. The character is too common as a verb.
+
+\subsection{Concessives}
+\mysec{16.2.4}
+
+雖然 and 但係 form the usual concessive pair. 但係 contributes
+\engine{COP-hai} on 係 and leaves 但 in characters.
+
+\section{Conditionals}
+\mysec{16.3}
+
+\subsection{Explicit conditionals}
+\mysec{16.3.1}
+
+The explicit conditional particle complex is 嘅話, rule \engine{GEWAA-cond}
+on both syllables, \textit{ge3} and \textit{waa6}. 如果 and 假如 are
+content conjunctions and may accompany it. 噉嘅話 ``in that case'' is 噉
+plus this complex. A pronoun plus 嘅 plus 話 is not this construction: 佢嘅
+話 is ``his words.'' The spacer joins the pronoun to 嘅 first, so the
+conditional fusion does not fire.
+
+\subsection{Implicit conditionals}
+\mysec{16.3.2}
+
+Two clauses in a row can be conditional with no marker. The engine does not
+insert 嘅話. If the speaker did not write it, we do not spell it.
+
+\subsection{Negative conditionals}
+\mysec{16.3.3}
+
+除非 and 唔係 introduce negative conditions. 唔係 is negator plus copula,
+both converted, one word.
+
+\section{Clefts and emphasis}
+\mysec{16.4}
+
+係 can cleft a phrase: 係佢食咗. Each 係 is \engine{COP-hai}. Focus
+particles at the end of the sentence are sentence particles, not a separate
+cleft morpheme.
+
+\section{Indirect speech}
+\mysec{16.5}
+
+A clause of saying, thinking, or knowing can be introduced by 話, rule
+\engine{WAA-comp}, syllable \textit{waa6}. The hosts we recognise include
+話 itself, 就係, 即係, 意思, 重點, 認為, 知, 知道, 覺得, 以為, 估計, 希望,
+想, and 代表. 話 the noun, and 話 the verb ``to say'' when nothing in that
+list precedes it, stay content under rule \engine{WAA-lex}.
+
+\input{chapters-grammar/generated/lex-complementizer.tex}
+\input{chapters-grammar/generated/ex-complementizer.tex}
+
+Relative clauses do not use 話. They use 嘅. Mixing the two is a tagging
+error, and the tests for 佢嘅話 and for 重點就係話 are there to keep them
+apart.

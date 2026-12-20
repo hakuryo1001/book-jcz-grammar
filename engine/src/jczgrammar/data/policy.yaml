@@ -1,0 +1,14 @@
+# Categories written in Jyutcitzi. Content words are never converted.
+# Pronouns, classifiers, question words, coverbs, demonstratives, and
+# localizers stay in honzi unless a caller passes a wider policy.
+convert:
+  - sfp
+  - aspect
+  - structural
+  - topic
+  - complementizer
+  - negator
+  - copula
+  - comparative
+  - directional
+  - adverbial

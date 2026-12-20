@@ -1,0 +1,154 @@
+\chapter{疑問}
+\label{ch:questions}
+
+疑問用助詞、正反問、疑問詞同語調嚟構成。助詞同否定詞 未 會轉換。疑問詞
+會標，預設唔轉換。\mysec{17}
+
+\begin{enginebox}
+\engine{SFP-me} 係子句結尾嘅 咩，\textit{me1}，會轉換。
+\engine{WH-me} 係名詞前面嘅 咩，\textit{mat1}，唔轉換。
+其餘由 \engine{WH-bingo} 到 \engine{WH-geido} 嘅條目會標，留喺漢字。
+正反問同附加問入面嘅 \engine{NEG-m}、\engine{NEG-mei}、\engine{NEG-mou}
+同 \engine{NEG-mai} 會轉換。
+\end{enginebox}
+
+\section{係非問}
+\mysec{17.1}
+
+\subsection{助詞問句}
+\mysec{17.1.1}
+
+咩 喺子句結尾係疑問助詞，\engine{SFP-me}，\textit{me1}。其他句末助詞喺語境
+入面亦都可以構成問句，尤其係 啊。佢哋保持第~\ref{ch:particles}~章自己嘅
+規則編號。音高上升係語調，唔係新條目。
+
+\subsection{正反問}
+\mysec{17.1.2}
+
+正反問將動詞圍住 唔 疊一次：食唔食、係唔係。唔 係 \engine{NEG-m}。動詞嘅
+兩個抄本係實詞。如果切分器將成個模式交返嚟做一截，我哋可能只喺形容詞詞幹
+前綴剝出否定詞嘅時候先見到佢。所以動詞正反問冇形容詞 唔 咁規則。否定詞
+只要作為語素睇得見，就轉換。
+
+\subsection{繫詞問句}
+\mysec{17.1.3}
+
+係唔係 係繫詞嘅正反問形式。每個睇得見嘅 係 都係 \engine{COP-hai}，唔 係
+\engine{NEG-m}。
+
+\subsection{帶 未 嘅完成問句}
+\mysec{17.1.4}
+
+食咗飯未 問事件有冇發生。咗 係 \engine{ASP-zo}，未 係 \engine{NEG-mei}。
+兩個都轉換。動詞同賓語唔轉換。
+
+\subsection{存在問句}
+\mysec{17.1.5}
+
+有冇 係 有 嘅正反問形式。冇 係 \engine{NEG-mou}。有 係實詞。
+
+\subsection{附加問}
+\mysec{17.1.6}
+
+係咪 同 好冇 做附加。咪 係 \engine{NEG-mai}。前面嘅 係，自己係一個詞嘅時候
+係繫詞。附加唔改變宿主子句入面嘅助詞。
+
+\subsection{語調同回聲問}
+\mysec{17.1.7}
+
+回聲問可以用升調重複一個短語，冇助詞。我哋唔加一個冇寫出嚟嘅助詞。語調
+唔喺字串入面。
+
+\subsection{答話}
+\mysec{17.1.8}
+
+答話用 係、唔係、有、冇，同句末助詞。規則同陳述一樣。冇答話語素。
+
+\subsection{對否定問句嘅回答}
+\mysec{17.1.9}
+
+粵語回答否定問句，用同事實相符嘅動詞或者否定詞，唔係用英文式、肯定個否定
+嘅「yes」。引擎拼面前有嘅語素。佢唔詮釋個答案。
+
+\section{選擇問}
+\mysec{17.2}
+
+兩個選項之間嘅 定 係實詞。每個選項可以係帶自己助詞嘅完整子句。
+
+\section{疑問詞問句}
+\mysec{17.3}
+
+疑問詞留喺原位。語法唔將佢哋提前，引擎亦都唔移動佢哋。佢哋係範疇
+\texttt{question}。預設政策唔轉換，所以一句滿係 邊個 嘅句子仍然用漢字顯示
+邊個。範疇存在，係等政策之後可以放寬。
+
+\input{../english/chapters-grammar/generated/lex-question.tex}
+
+\subsection{邊個}
+\mysec{17.3.1}
+
+邊個 係 \engine{WH-bingo}。佢亦都喺切分器嘅代詞名單上面，用嚟分詞，所以係
+一個詞。轉換範疇係疑問，唔係代詞。
+
+\subsection{咩}
+\mysec{17.3.2}
+
+乜嘢 係 \engine{WH-matje}。咩 喺名詞前面係 \engine{WH-me}，\textit{mat1}。
+咩 喺子句結尾係助詞，另一個音節。呢種分開同話題 呢 對指示 呢 係同一類。
+
+\subsection{邊}
+\mysec{17.3.3}
+
+邊 加量詞表示「邊一個」。邊 如果唔係列出嚟嘅疑問詞嘅一部分，就係實詞。
+量詞按通常方式標，唔轉換。
+
+\subsection{邊度}
+\mysec{17.3.4}
+
+邊度 係 \engine{WH-bindou}。喺邊度 包含介動詞 喺，留喺漢字。
+
+\subsection{幾時}
+\mysec{17.3.5}
+
+幾時 係 \engine{WH-geisi}。今日 呢類時間名詞係實詞，唔係疑問詞。
+
+\subsection{點解}
+\mysec{17.3.6}
+
+點解 係 \engine{WH-dimgaai}。做咩 亦都可以表示「點解」；如果被拆開，咩
+唔係子句結尾嘅時候係 \engine{WH-me}。
+
+\subsection{點}
+\mysec{17.3.7}
+
+點 同 點樣 係 \engine{WH-dim} 同 \engine{WH-dimjoeng}。點 做動詞「指」喺
+我哋預期嘅正文入面，成個詞好少見。成個詞 點 標成疑問詞。
+
+\subsection{幾多}
+\mysec{17.3.8}
+
+幾多 係 \engine{WH-geido}。幾 喺形容詞前面係程度詞，分詞器可以連住，唔係
+疑問詞。列出嚟嘅形式係雙音節詞。
+
+\subsection{提前嘅疑問詞}
+\mysec{17.3.9}
+
+疑問詞可以做話題。後面嘅 呢 會係話題標記。疑問詞仍然係疑問詞。我哋冇特別
+嘅前置規則。
+
+\section{間接問句}
+\mysec{17.4}
+
+嵌入問句用同樣嘅疑問詞或者正反問，往往喺 知 或者 問 下面。唔一定要 話。
+如果 話 出現喺列出嚟嘅宿主後面，佢係補語標記，唔係疑問助詞。
+
+\section{多重問句}
+\mysec{17.5}
+
+一個子句入面兩個疑問詞各自標註。詞庫入面冇嘢將佢哋並列。
+
+\section{感嘆問句}
+\mysec{17.6}
+
+感嘆可以用同問句一樣嘅句末助詞，或者 啊 同 喎。規則係助詞自己嘅規則。
+我哋唔加感嘆範疇。嘆詞喺下一章。

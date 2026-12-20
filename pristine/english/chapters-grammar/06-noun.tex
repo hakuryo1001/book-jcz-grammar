@@ -1,0 +1,131 @@
+\chapter{The noun phrase}
+\label{ch:noun}
+
+The noun itself stays in characters. What the engine rewrites inside the
+noun phrase is 嘅, and, if the policy is widened, demonstratives and
+classifiers. \mysec{6}
+
+\section{Definiteness and demonstratives}
+\mysec{6.1}
+
+A bare noun can be definite in subject position and indefinite in object
+position. No particle marks that. Demonstratives do mark it, and they are
+tagged.
+
+\subsection{Classifier plus noun}
+\mysec{6.1.1}
+
+本 without 呢 can still mean ``the book'' in the right context. We tag 本
+as a classifier when a number or a demonstrative precedes it. A bare
+classifier before a noun is left as content unless that condition holds, so
+that we do not call every 個 a classifier.
+
+\subsection{Demonstratives}
+\mysec{6.1.2}
+
+呢 is ``this'' before a classifier, rule \engine{NE-dem}, syllable
+\textit{ni1}. 嗰 is ``that,'' rule \engine{DEM-go}, syllable \textit{go2}.
+Neither is converted by default. The topic use of 呢 is a different rule
+and a different syllable; see Chapter~\ref{ch:sentence}.
+
+\subsection{Demonstratives in apposition}
+\mysec{6.1.3}
+
+A demonstrative phrase can stand next to a noun it expands. The
+demonstrative is still \engine{NE-dem} or \engine{DEM-go}. Apposition does
+not insert 嘅, so there is nothing extra to convert.
+
+\section{Classifiers}
+\mysec{6.2}
+
+Classifiers are listed in the lexicon with category \texttt{classifier}.
+The default policy leaves them in characters. The list is not every
+classifier in the language. It is the set the tagger needs in order to
+recognise ``this'' and ``that.''
+
+\input{chapters-grammar/generated/lex-classifier.tex}
+\input{chapters-grammar/generated/lex-demonstrative.tex}
+
+\subsection{Syntax and usage}
+\mysec{6.2.1}
+
+The usual order is demonstrative, number, classifier, noun. 呢兩本書 is
+demonstrative, number, classifier, noun. Only the demonstrative is a
+candidate for conversion, and only if that category is turned on. Numbers
+are content.
+
+\subsection{Measure classifiers}
+\mysec{6.2.2}
+
+Measure words such as 杯 quantify a mass. 啲 is the one we always tag,
+\engine{CL-di}, because it is also the plural marker and it is easy to
+confuse with a particle. It is not converted by default.
+
+\subsection{Sortal classifiers}
+\mysec{6.2.3}
+
+Sortal classifiers pick out a unit of a count noun: 個, 本, 隻, 條, 間.
+They are tagged only in the demonstrative or numeral context described
+above.
+
+\subsection{Alternative classifiers}
+\mysec{6.2.4}
+
+A noun can take more than one classifier, with a change in meaning. The
+engine does not choose the ``right'' classifier. It tags whatever
+classifier character is present.
+
+\subsection{Verbal classifier phrases}
+\mysec{6.2.5}
+
+次 and 場 can count events. After a verb they sometimes look like aspect.
+We do not treat them as aspect. 吓 is the delimitative aspect marker;
+次 is a classifier. The characters differ, and so do the rules.
+
+\section{Possession and modification}
+\mysec{6.3}
+
+嘅 is one character and several rules. The syllable is always \textit{ge3}.
+The rule id records which job it is doing, because the jobs are not the
+same construction even though the spelling is the same.
+
+\begin{enginebox}
+\engine{GE-poss-pron} joins 嘅 to a pronoun: 我嘅書.
+\engine{GE-poss-noun} leaves 嘅 as its own word after a noun: 學生 嘅 書.
+\engine{GE-mod} joins 嘅 to an adjective or a verb that has already taken
+aspect: 深嘅, 食咗嘅.
+\engine{GE-loc} joins 嘅 to a localizer.
+\engine{GE-rel} is the 嘅 of a longer relative clause, its own word.
+\engine{GE-final} is sentence-final 嘅, its own word.
+\engine{GEWAA-cond} is the 嘅 inside 嘅話.
+All of these are category \texttt{structural} and are converted. The noun
+is not.
+\end{enginebox}
+
+\input{chapters-grammar/generated/lex-structural.tex}
+\input{chapters-grammar/generated/ex-ge.tex}
+
+\subsection{Possession with 嘅}
+\mysec{6.3.1}
+
+After a pronoun, 嘅 is part of the pronoun word. After a noun, it is a
+separate word. That reproduces the spacing already used in the Cantonese
+logic chapters, and it keeps 佢嘅 話 from being read as the conditional
+嘅話. The 話 in 佢嘅 話 is the noun ``words,'' rule \engine{WAA-lex}, and it
+is not converted.
+
+\subsection{Possession with a classifier}
+\mysec{6.3.2}
+
+我本書, with a classifier and no 嘅, is possessive too. There is no 嘅 to
+convert. The classifier is tagged only if a number or demonstrative is
+present; 我 is a pronoun, so 本 in 我本書 may remain content. The meaning
+is still possessive. We accept the miss rather than convert 本.
+
+\subsection{Associative constructions}
+\mysec{6.3.3}
+
+Not every 嘅 is ownership. 今日嘅新聞 is associative. If 今日 is tagged as
+a noun, the 嘅 is \engine{GE-poss-noun}. We use one rule for ``noun plus
+嘅'' and do not subdivide ownership from association. The spelling is the
+same.

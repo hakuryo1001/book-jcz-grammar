@@ -1,0 +1,8 @@
+category: complementizer
+my: "16.5"
+entries:
+  - hanzi: 話
+    jyutping: waa6
+    gloss: "that (complementizer)"
+    rule_ids: [WAA-comp, GEWAA-cond]
+    my: "16.5"

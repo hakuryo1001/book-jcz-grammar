@@ -1,0 +1,104 @@
+\chapter{Word structure}
+\label{ch:word}
+
+A word, for the segmenter, is a span with spaces around it. Inside the span
+there may be more than one morpheme. The converter rewrites morphemes, not
+the space. \mysec{2}
+
+\section{Reduplication}
+\mysec{2.1}
+
+Reduplication is word formation, not inflection. The engine does not strip a
+copied syllable and convert it. 紅紅哋 stays one content word if the
+segmenter keeps it together.
+
+\subsection{Nouns and classifiers}
+\mysec{2.1.1}
+
+A classifier or a noun copied for the meaning ``every'' is still a
+classifier or a noun. 個個 is not two instances of the grammatical
+classifier for the converter to spell. Default policy leaves classifiers in
+characters anyway.
+
+\subsection{Verbs and adjectives}
+\mysec{2.1.2}
+
+A doubled verb can mean a short or tentative action, which is close to the
+delimitative 吓. We do not treat the copy as an aspect marker. Only the
+character 吓, or 咗 and the other listed markers, is an aspect morpheme.
+
+\subsection{Sound-symbolic reduplication}
+\mysec{2.1.3}
+
+Onomatopoeia is content. It is often more than one syllable and often
+poorly covered by the segmenter's dictionary. Unsegmented chunks stay in
+characters.
+
+\section{Prefixes and suffixes}
+\mysec{2.2}
+
+The suffixes we care about are the grammatical ones in the lexicon, not the
+nominal suffixes such as 仔 and 家. Those nominal suffixes are part of the
+content word.
+
+\subsection{Prefixes}
+\mysec{2.2.1}
+
+The prefix we convert is the negator on an adjective: 唔清楚 is one word,
+唔 is \engine{NEG-m}, and 清楚 stays. 唔 before a verb is a separate word
+and is still the negator: 唔 知道. The spacing is the difference between
+``adjective'' and ``verb phrase.''
+
+\subsection{Suffixes}
+\mysec{2.2.2}
+
+Aspect markers, 得, 嘅 on a modifier, and 出嚟 are suffixes in the sense
+that they join the word on their left. The rule id is on the suffix. The
+stem's characters are unchanged.
+
+\subsection{Infixes}
+\mysec{2.2.3}
+
+唔 and 得 can appear inside a verb-object compound: 睇唔見, 食得消. The
+segmenter does not yet have a general infix rule. If the whole compound is
+one dictionary word, it stays one content word. If 唔 is a separate token,
+it is tagged as the negator.
+
+\section{Compounding}
+\mysec{2.3}
+
+Compounds are content words. The glossary of logical terms used by the
+older book is still consulted when this engine spaces that book, so a
+multi-character term is not split. A compound is not a licence to convert
+its last character just because that character is also a particle
+somewhere else. 要緊 is one word; the 緊 in it is not progressive.
+
+\subsection{Compound nouns}
+\mysec{2.3.1}
+
+A compound noun is a noun. 嘅 after it, when the 嘅 is a separate word, is
+possessive or associative, rule \engine{GE-poss-noun}, and only 嘅 is
+converted.
+
+\subsection{Compound adjectives}
+\mysec{2.3.2}
+
+A compound adjective can host 嘅 and the comparative, like a simple
+adjective. 合適 is treated as a modifier even when the tagger's
+part-of-speech guess says ``verb,'' because 合適嘅 is the ordinary
+attributive form.
+
+\subsection{Verb-object compounds}
+\mysec{2.3.3}
+
+Many verb-object compounds are stored as one word: 睇書 can be two words,
+while a lexicalised compound may be one. Aspect usually follows the verb,
+or follows the whole compound if the compound is one verb. We attach 咗 to
+whatever the segmenter presented as the host, provided the host is allowed
+to take aspect.
+
+\subsection{Subject-verb compounds}
+\mysec{2.3.4}
+
+Subject-verb compounds of the 地震 type are content nouns or verbs. They
+are not given a special rule.

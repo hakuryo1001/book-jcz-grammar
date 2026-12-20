@@ -1,0 +1,94 @@
+\chapter{Sentence structure}
+\label{ch:sentence}
+
+Cantonese is subject-verb-object in the neutral order, and it is
+topic-prominent: a phrase can be set out in front and then talked about.
+The engine's interest here is the topic marker, not the order of the
+content words. \mysec{4}
+
+\section{Basic word order}
+\mysec{4.1}
+
+The neutral order is subject, verb, object. Nothing in the converter
+reorders tokens. Spaces follow the segmenter. 我食咗飯 is three words after
+joining: 我, 食咗, 飯.
+
+\subsection{Object before the verb}
+\mysec{4.1.1}
+
+An object can stand before the verb when it is topical, or with 將. 將 is
+a coverb, category \texttt{coverb}, not converted by default. The object
+itself is content.
+
+\subsection{Verb before the subject}
+\mysec{4.1.2}
+
+Presentative sentences can put the verb first. The verb is still a verb.
+If it carries 咗, the marker is \engine{ASP-zo} as usual.
+
+\subsection{Right-dislocation}
+\mysec{4.1.3}
+
+A subject or an adverb can be added after the clause, often after a
+particle: 食咗飯喇，佢. The particle still belongs to the clause, and the
+dislocated phrase is a following word. We do not pull the dislocated phrase
+back.
+
+\section{Topicalization}
+\mysec{4.2}
+
+A topic is announced and then a comment is made. The particle 呢 after the
+topic is rule \engine{NE-topic}, reading \textit{ne1}. The same character
+before a classifier is ``this,'' rule \engine{NE-dem}, reading \textit{ni1}.
+The two readings are different syllables. Getting this wrong would spell
+the wrong block.
+
+\begin{enginebox}
+\engine{NE-topic} when 呢 stands after a phrase and before a comma, a
+predicate such as 係 or 就, or the end of the clause.
+\engine{NE-dem} when 呢 stands before a classifier, or at the start of a
+noun phrase. Demonstratives are not converted unless the policy lists
+\texttt{demonstrative}. Topic 呢 is converted.
+\end{enginebox}
+
+\input{chapters-grammar/generated/ex-topic.tex}
+
+\subsection{Topicalized objects}
+\mysec{4.2.1}
+
+The object can be the topic: 呢本書呢，我讀咗. The first 呢 is
+demonstrative, the second is the topic marker, and 咗 is perfective. Three
+rules, three different decisions.
+
+\subsection{Hanging topics}
+\mysec{4.2.2}
+
+A hanging topic is not an argument of the verb. 水果呢，我鍾意蘋果. The 呢
+is still \engine{NE-topic}. The engine does not check that the topic is a
+grammatical argument. Position is enough.
+
+\subsection{Secondary topics}
+\mysec{4.2.3}
+
+A second topic can appear after the subject. Each 呢 is tagged from its own
+right-hand context. We do not limit the clause to one topic particle.
+
+\subsection{Verb fronting}
+\mysec{4.2.4}
+
+A verb can be copied to the front for contrast. The copy and the main verb
+are both content. Aspect stays on the main verb.
+
+\subsection{Definite subjects}
+\mysec{4.2.5}
+
+A bare noun in subject position tends to be definite. That is a fact about
+interpretation. It does not add a morpheme, so the converter has nothing to
+do unless a demonstrative or a classifier is actually there.
+
+\subsection{Topic chains}
+\mysec{4.2.6}
+
+In a chain, the topic is said once and several clauses follow. Later
+clauses may have a zero subject. We do not insert a pronoun. A particle at
+the end of each clause is tagged on its own.

@@ -1,0 +1,151 @@
+\chapter{Aspect and verbal particles}
+\label{ch:aspect}
+
+Cantonese does not inflect the verb for tense. It marks aspect, and it
+adds directional and quantifying particles after the verb. Those markers
+are the main thing this engine writes in Jyutcitzi. The verb stays in
+characters. \mysec{11}
+
+\section{Aspect and time}
+\mysec{11.1}
+
+Time is usually carried by adverbs and by context: 琴日, 聽日, 已經. Those
+are content words. Aspect says something about the shape of the event, not
+the calendar. 食咗飯 can be past or future depending on the adverb. The
+rule on 咗 does not change.
+
+\section{Aspect markers}
+\mysec{11.2}
+
+The markers we join to the verb are 咗, 緊, 住, 過, 埋, 晒, and the
+sequence 埋晒. 開 and 吓 are tagged when they follow a verb as their own
+word. 親 is tagged the same way, for the adversative and habitual uses.
+
+\begin{enginebox}
+\engine{ASP-zo} perfective, \engine{ASP-gan} progressive, \engine{ASP-zyu}
+continuous, \engine{ASP-gwo} experiential, \engine{ASP-maai} additive,
+\engine{ASP-saai} exhaustive, \engine{ASP-hoi} away or habitual,
+\engine{ASP-haa} delimitative, \engine{ASP-can} adversative. All are
+converted. A stem that merely ends in the same character is not: 要緊,
+記住, 經過, 記得 stay whole.
+\end{enginebox}
+
+\input{chapters-grammar/generated/lex-aspect.tex}
+\input{chapters-grammar/generated/ex-aspect.tex}
+
+\subsection{Where the marker sits}
+\mysec{11.2.1}
+
+The marker is a suffix on the verb word. There is no space in 食咗. The
+object, if there is one, follows as the next word: 食咗 飯. A pronoun
+object does not take the marker. Negation stays outside: 冇食飯 uses 冇
+rather than 咗, and 未食 is ``not yet.''
+
+\subsection{Progressive 緊}
+\mysec{11.2.2}
+
+緊 is the progressive, \textit{gan2}. 讀緊書 is one verb word plus the
+object. 緊 is not the 緊 of 要緊 or 緊張. Those words are on a block list
+and are not split.
+
+\subsection{Continuous 住}
+\mysec{11.2.3}
+
+住 after a verb is continuous or resultative-stative, \textit{zyu6}, rule
+\engine{ASP-zyu}. The same character as its own word, with no verb host, is
+the verb ``to live'' or ``to stay,'' rule \engine{ZYU-verb}, and it is not
+converted. 睇住佢 converts 住. A sentence that is just 住喺度 does not.
+
+\subsection{Perfective 咗}
+\mysec{11.2.4}
+
+咗 is the perfective, \textit{zo2}, rule \engine{ASP-zo}. It is the
+clearest verbal ending in the system: the character is hardly used for
+anything else. It is always converted when it is a morpheme of its own,
+whether it was a separate token or glued to the verb by the segmenter.
+
+\subsection{Experiential 過}
+\mysec{11.2.5}
+
+過 after a verb is experiential, \engine{ASP-gwo}, \textit{gwo3}. 過 after
+an adjective is the comparative, \engine{COMP-gwo}, the same syllable and
+a different rule. 我食過飯 is experiential. 佢高過我 is comparative. The
+verb 過 ``to cross,'' when it is the whole word, is \engine{GWO-verb} and
+is not converted. 經過 is on the block list so the 過 inside it is not
+peeled.
+
+\subsection{有 and 冇 as auxiliaries}
+\mysec{11.2.6}
+
+有 is a content verb. 冇 is the negative existential and the negator of
+past or possessive predicates, rule \engine{NEG-mou}, and it is converted.
+It is not an aspect suffix. It stands before the verb: 冇 食.
+
+\subsection{Delimitative 吓}
+\mysec{11.2.7}
+
+吓 is a short or tentative try, \textit{haa5}, rule \engine{ASP-haa}. We
+do not use the character 下 for this rule. 下 is also ``down'' and ``under,''
+and treating every postverbal 下 as delimitative would convert the wrong
+word. 吓 is unambiguous enough to tag when it follows a verb.
+
+\subsection{Inchoative and continuative}
+\mysec{11.2.8}
+
+起上嚟 and 落去 can mark the start or the continuation of an event. 落去 is
+in the directional list, rule \engine{DIR-lokheoi}, and is converted when
+it is the whole word or a suffix. A longer idiom that the segmenter keeps
+as one unknown chunk stays in characters.
+
+\subsection{Habitual 開}
+\mysec{11.2.9}
+
+開 after a verb can mean ``away'' or a habit, \engine{ASP-hoi}. It is
+tagged only when the previous word can host a particle. Sentence-initial
+開 is the verb ``to open'' and is content.
+
+\section{Verbal particles}
+\mysec{11.3}
+
+Beyond the aspect markers proper, a verb can take a particle that adds
+direction, result, or quantity. Several of these are converted. Resultative
+complements that are ordinary verbs or adjectives, such as 見 in 聽見, are
+not in the particle list and stay content.
+
+\subsection{Directional particles}
+\mysec{11.3.1}
+
+The directional set we recognise is built from a small paradigm: 出, 入,
+上, 落, 過, 返, combined with 嚟 ``towards the speaker'' or 去 ``away.''
+寫出嚟 joins 出嚟 to the verb and converts the directional, rule
+\engine{DIR-ceotlei}. The verb 寫 stays. A bare 出嚟, with no host, is the
+same rule. 過去 ``the past'' is not in the paradigm, so the noun is not
+converted by accident.
+
+\input{chapters-grammar/generated/lex-directional.tex}
+\input{chapters-grammar/generated/ex-directional.tex}
+
+\subsection{Resultative particles}
+\mysec{11.3.2}
+
+Resultative particles such as 好 in 做好, or 完, are content if they are
+not in the lexicon. 得 between a verb and a result is the structural
+particle \engine{DAK-pot}, discussed with modality. We would rather leave
+a rare resultative in characters than spell a content adjective as if it
+were inflection.
+
+\subsection{Quantifying particles}
+\mysec{11.3.3}
+
+晒 is exhaustive, \engine{ASP-saai}: the action applies to all of the
+object or the subject. 埋 is additive or closing, \engine{ASP-maai}.
+埋晒 is both, in that order. They join the verb when they are separate
+tokens, and they are peeled off the end of a verb word when the stem looks
+like a verb or an adjective.
+
+\subsection{Adversative 親}
+\mysec{11.3.4}
+
+親 after a verb can mean that the event happened to someone adversely, or
+that it happens whenever some condition holds. Rule \engine{ASP-can},
+\textit{can1}. It is tagged only postverbally, so 父親 is not split.

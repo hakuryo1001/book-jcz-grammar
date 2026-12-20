@@ -1,0 +1,6 @@
+name = "jczgrammar"
+version = "0.1.0"
+defaultTargets = ["JczGrammar"]
+
+[[lean_lib]]
+name = "JczGrammar"

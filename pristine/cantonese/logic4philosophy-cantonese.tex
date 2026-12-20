@@ -1,0 +1,60 @@
+\documentclass[10pt, openany]{book}
+
+\input{preamble/page.tex}
+
+\usepackage[utf8]{inputenc}
+\usepackage{ctex}
+\usepackage{xeCJKfntef}
+\renewcommand{\emph}[1]{\CJKunderdot{#1}}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE]{\thepage}
+\fancyfoot[RO]{\thepage}
+\makeatletter
+\let\ps@plain\ps@fancy
+\makeatother
+
+\input{preamble/main.tex}
+
+% Latin (English glosses, names, bibliography) in Source Serif 4.
+% Ordinary Chinese, including colloquial Cantonese, stays on BabelStone Han,
+% which preamble/main.tex already set as the CJK font. The Jyutcitzi font
+% (\jcz, also from the preamble) is only for private-use characters; setting
+% it as the CJK font leaves 嘅, 咗, 啲 and the rest as empty boxes.
+\setmainfont{SourceSerif4}[Extension = .otf, UprightFont = *-Regular,
+  ItalicFont = *-RegularIt, BoldFont = *-Bold, BoldItalicFont = *-BoldIt, Ligatures = TeX]
+\xeCJKDeclareCharClass{Default}{"2018, "2019, "201C, "201D, "2014, "2013, "2026}
+% Keep the word spaces that tools/canto_space.py writes between Cantonese words.
+\xeCJKsetup{CJKspace=true}
+\raggedbottom
+\renewcommand{\contentsname}{目錄}
+\renewcommand{\indexname}{索引}
+
+\begin{document}
+\sloppy
+
+\input{cover/cover.tex}
+
+\input{chapters-cantonese/preface.tex}
+
+\tableofcontents
+
+\input{chapters-cantonese/1.tex}
+\input{chapters-cantonese/2.tex}
+\input{chapters-cantonese/3.tex}
+\input{chapters-cantonese/4.tex}
+\input{chapters-cantonese/5.tex}
+\input{chapters-cantonese/6.tex}
+\input{chapters-cantonese/7.tex}
+\input{chapters-cantonese/8.tex}
+\input{chapters-cantonese/9.tex}
+\input{chapters-cantonese/10.tex}
+\input{chapters-cantonese/answers.tex}
+\input{chapters-cantonese/references.tex}
+\input{chapters-cantonese/glossary.tex}
+
+\printindex
+
+\end{document}

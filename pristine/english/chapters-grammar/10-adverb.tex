@@ -1,0 +1,98 @@
+\chapter{Adverbial constructions}
+
+Adverbs are mostly content. Three grammatical families are not: the degree
+words 咁 and 噉, the viewpoint ending 嚟講, and the sentence particles that
+happen to have an adverbial meaning, which are treated in
+Chapter~\ref{ch:particles}. \mysec{10}
+
+\section{Adverbs on the verb phrase}
+\mysec{10.1}
+
+An adverb precedes the verb it modifies. The segmenter may or may not join
+it. Joining is not conversion. 已經食咗 converts 咗 only.
+
+\subsection{Universal 都}
+\mysec{10.1.1}
+
+都 is the adverb of universal scope: ``all,'' ``even,'' ``already'' in
+some sentences. It is not in the conversion policy. It is easy to confuse
+with a particle because it is short and frequent. We leave it in characters
+so that a sentence full of 都 does not turn into a sentence full of blocks.
+Quantification is discussed in Chapter~\ref{ch:quant}.
+
+\subsection{咁}
+\mysec{10.1.2}
+
+咁 is the degree word ``so,'' \textit{gam3}, rule
+\engine{GAM-so}. It is category \texttt{structural} and it is converted.
+It is not the same character as 噉.
+
+\subsection{噉 and 噉樣}
+\mysec{10.1.3}
+
+噉 is ``thus, in that case,'' \textit{gam2}, rule \engine{GAM-dem}.
+噉嘅話 is the conditional construction: 嘅 and 話 are both
+\engine{GEWAA-cond}, and 噉 is \engine{GAM-dem} when it is its own word.
+噉樣, if the segmenter keeps it as one word, is content unless it exactly
+matches an entry. We have not given 噉樣 its own entry; 噉 alone is the
+form we spell.
+
+\subsection{Reduplicated adverbs}
+\mysec{10.1.4}
+
+A reduplicated adverb is content. The reduplication is not a particle.
+
+\section{Comparison of adverbs}
+\mysec{10.2}
+
+Adverbs compare with the same 過 as adjectives when the host is felt to be
+gradible. If the part-of-speech guess calls the host an adjective, the rule
+is \engine{COMP-gwo}. If it calls the host a verb, the rule is
+\engine{ASP-gwo}. That is a limitation of the tagger, and the syllable is
+the same, so the composed block looks the same either way.
+
+\section{Sentence adverbs}
+\mysec{10.3}
+
+\subsection{Position}
+\mysec{10.3.1}
+
+Sentence adverbs stand at the front or after the topic. They are content
+words: 其實, 可能, 當然. 可能 joined to 嘅 is a modifier for spacing
+purposes; 可能 itself is not converted.
+
+\subsection{Quantity}
+\mysec{10.3.2}
+
+Adverbs of quantity such as 差唔多 are content. 差唔多 contains 唔 but is
+one word in any good segmentation. If it is split, 唔 is the negator. We
+do not add a special entry.
+
+\subsection{Time}
+\mysec{10.3.3}
+
+Time adverbs are content. They locate the event. Aspect markers do not.
+
+\subsection{Frequency}
+\mysec{10.3.4}
+
+Frequency adverbs are content. 吓 as delimitative aspect is not a frequency
+adverb; see \engine{ASP-haa}.
+
+\section{Adverbial phrases}
+\mysec{10.4}
+
+\subsection{Viewpoint 嚟講}
+\mysec{10.4.1}
+
+嚟講 is a viewpoint ending on the phrase it follows: 具體嚟講
+``specifically,'' 對我嚟講 ``as far as I am concerned'' when the host can
+take the ending. The rule is \engine{ADV-leigoeng}, syllables \textit{lei4
+gong2}, and both syllables are converted because the whole ending is
+grammatical. A pronoun host does not always take the join in the spacer,
+which is why some older sentences still show 嚟 and 講 as separate words
+after 佢. When they are separate, 嚟 is not automatically the directional
+particle.
+
+\input{chapters-grammar/generated/lex-adverbial.tex}
+\input{chapters-grammar/generated/ex-adverb.tex}

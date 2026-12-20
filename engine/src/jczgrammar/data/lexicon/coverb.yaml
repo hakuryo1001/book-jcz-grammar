@@ -1,0 +1,10 @@
+category: coverb
+my: "7.2.1"
+entries:
+  - {hanzi: 喺, jyutping: hai2, rule_ids: [COV-hai], gloss: "at, in", my: "7.1.1"}
+  - {hanzi: 畀, jyutping: bei2, rule_ids: [COV-bei], gloss: "give, to, by", my: "8.2.2"}
+  - {hanzi: 俾, jyutping: bei2, rule_ids: [COV-bei2], gloss: "give, to, by", my: "8.2.2"}
+  - {hanzi: 同, jyutping: tung4, rule_ids: [COV-tung], gloss: "with, for", my: "7.2.1"}
+  - {hanzi: 將, jyutping: zoeng1, rule_ids: [COV-zoeng], gloss: "object marker", my: "8.3.3"}
+  - {hanzi: 對, jyutping: deoi3, rule_ids: [COV-deoi], gloss: "towards", my: "7.2.1"}
+  - {hanzi: 由, jyutping: jau4, rule_ids: [COV-jau], gloss: "from, by", my: "7.2.1"}

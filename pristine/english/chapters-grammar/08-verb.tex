@@ -1,0 +1,156 @@
+\chapter{The verb phrase}
+\label{ch:verb}
+
+The verb stem is content. This chapter says what else can sit in the verb
+phrase, and which of those pieces the engine rewrites. \mysec{8}
+
+\section{Types of verb}
+\mysec{8.1}
+
+\subsection{The copula 係}
+\mysec{8.1.1}
+
+係 is the copula, \textit{hai6}, rule \engine{COP-hai}. It is converted.
+It is not a verb of action and it does not take 咗 in ordinary predication.
+In 但係, 唔係, and 就係 the 係 is still the copula, joined into one word with
+the preceding syllable. Other uses of 係, including 係 in 係咁 ``like
+that,'' are the same rule when 係 is its own word.
+
+\input{chapters-grammar/generated/lex-copula.tex}
+\input{chapters-grammar/generated/ex-copula.tex}
+
+\subsection{Stative verbs}
+\mysec{8.1.2}
+
+Stative verbs, including many adjectives used as predicates, do not need
+係. 佢高 is a complete predicate. 過 after such a predicate is comparative
+if the host is tagged as an adjective.
+
+\subsection{Verbs of perception}
+\mysec{8.1.3}
+
+見, 睇, 聽 are content. Aspect and directionals attach in the ordinary
+way: 睇住, 睇過.
+
+\subsection{Verbs of cognition}
+\mysec{8.1.4}
+
+知, 覺得, 以為, 認為, 希望, 想 are content, and they are also the verbs
+that license the complementizer 話. The verb is not converted. 話 after
+one of them is \engine{WAA-comp} and is converted. See
+Chapter~\ref{ch:coord}.
+
+\section{Objects and transitivity}
+\mysec{8.2}
+
+\subsection{Direct and directional objects}
+\mysec{8.2.1}
+
+A directional object is the place or person a motion is aimed at. The
+object is content. The directional particle, if any, is the one in
+Chapter~\ref{ch:aspect}, not the object.
+
+\subsection{Double objects}
+\mysec{8.2.2}
+
+畀 takes an indirect object and a direct object. 畀 itself is the coverb
+and verb \engine{COV-bei}. Under the default policy it stays in characters.
+The objects stay in characters. Nothing between them is a particle unless
+an aspect marker is actually present: 畀咗 converts only 咗.
+
+\subsection{Quantified objects}
+\mysec{8.2.3}
+
+A quantified object is a number, a classifier, and a noun. See
+Chapter~\ref{ch:noun}. The verb is unaffected.
+
+\subsection{Verb-object compounds}
+\mysec{8.2.4}
+
+If the segmenter returns a verb-object compound as one word, aspect may
+still be peeled from the end when the ending is 咗 or another unconditional
+marker. 記得咗 keeps 記得, because 記得 is on the block list, and converts
+咗. That is the right split: 得 inside 記得 is not the potential particle.
+
+\subsection{Adverbial objects}
+\mysec{8.2.5}
+
+An adverbial object such as a duration or a frequency follows the verb and
+is content. 吓 as delimitative aspect is not an adverbial object; it is
+\engine{ASP-haa}. The two are different characters from 下 in most of the
+texts we expect.
+
+\section{Serial verbs}
+\mysec{8.3}
+
+\subsection{Directional verbs}
+\mysec{8.3.1}
+
+A motion verb plus a directional particle is the pattern 走出去, 行返嚟.
+Where the directional is in the lexicon, it is converted and the motion
+verb is not.
+
+\subsection{Serial actions}
+\mysec{8.3.2}
+
+Two verbs in a row that describe one sequence are both content, unless the
+second is on the particle list. 去 is not converted when it is the main
+verb ``to go.'' It is converted only as part of a directional compound such
+as 入去.
+
+\subsection{The 將 construction}
+\mysec{8.3.3}
+
+將 fronts the object. It is \engine{COV-zoeng}, not converted by default.
+The verb after the fronted object takes aspect in the ordinary place.
+
+\section{Passives}
+\mysec{8.4}
+
+The spoken passive uses 畀 or 俾 before the agent, or with the agent
+omitted. The coverb stays in characters. The main verb's aspect is
+converted as usual.
+
+\subsection{Indirect passives}
+\mysec{8.4.1}
+
+An indirect passive affects someone who is not the verb's direct object.
+The marking is still 畀, not a different particle. We do not add a rule.
+
+\subsection{Resultative passives}
+\mysec{8.4.2}
+
+A result can follow the passive verb. The result is content unless it is
+one of the listed particles.
+
+\section{Causative and resultative constructions}
+\mysec{8.5}
+
+\subsection{Causatives}
+\mysec{8.5.1}
+
+令, 使, and 叫 as causative verbs are content. The caused verb may take
+its own aspect marker, which is converted.
+
+\subsection{Resultative compounds}
+\mysec{8.5.2}
+
+A resultative compound is one verb word. We do not split it into verb plus
+adjective unless the second piece is a listed particle.
+
+\subsection{Extent complements}
+\mysec{8.5.3}
+
+The extent complement is often introduced by 到 or by 得. 得 in that
+position, when the segmenter has joined it to the verb, is
+\engine{DAK-pot}. 到 is not in the particle lexicon and stays content.
+This is a known gap: some extent sentences will keep 到 in characters,
+which is what we want until 到 can be disambiguated from the verb ``to
+arrive.''
+
+\subsection{Inverted resultatives}
+\mysec{8.5.4}
+
+Some resultatives put the result before the verb with a copy or with 得.
+We handle only the 得 that the segmenter has attached to a host. A freer
+paraphrase is left to the ordinary word segmentation.

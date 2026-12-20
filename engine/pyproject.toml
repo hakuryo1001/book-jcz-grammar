@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jczgrammar"
+version = "0.1.0"
+description = "Segment Cantonese and write grammatical particles in Jyutcitzi."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pycantonese==5.0.0",
+    "pyyaml>=6",
+    "jczspec",
+]
+
+[project.scripts]
+jczg = "jczgrammar.cli:main"
+
+[tool.uv.sources]
+jczspec = { path = "../../../jcz/jcz-grand-migration", editable = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jczgrammar"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src/jczgrammar" = "jczgrammar"
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/jczgrammar/data" = "jczgrammar/data"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pypdf>=5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

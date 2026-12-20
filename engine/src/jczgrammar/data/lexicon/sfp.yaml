@@ -1,0 +1,21 @@
+category: sfp
+my: "18.3"
+entries:
+  - {hanzi: 㗎, jyutping: gaa3, rule_ids: [SFP-gaa], gloss: "assertive, explanatory", my: "18.3.2"}
+  - {hanzi: 啊, jyutping: aa3, rule_ids: [SFP-aa], gloss: "softening, reminding", my: "18.3.5"}
+  - {hanzi: 呀, jyutping: aa3, rule_ids: [SFP-aa4], gloss: "softening", my: "18.3.5"}
+  - {hanzi: 喇, jyutping: laa3, rule_ids: [SFP-laa], gloss: "change of state", my: "18.3.6"}
+  - {hanzi: 啦, jyutping: laa1, rule_ids: [SFP-laa1], gloss: "current relevance, suggestion", my: "18.3.3"}
+  - {hanzi: 嘞, jyutping: laak3, rule_ids: [SFP-laak], gloss: "completed change", my: "18.3.6"}
+  - {hanzi: 囉, jyutping: lo1, rule_ids: [SFP-lo], gloss: "obviousness", my: "18.3.2"}
+  - {hanzi: 喎, jyutping: wo3, rule_ids: [SFP-wo], gloss: "evidential, unexpected", my: "18.3.4"}
+  - {hanzi: 咩, jyutping: me1, rule_ids: [SFP-me], gloss: "surprise, rhetorical question", my: "18.3.1"}
+  - {hanzi: 啩, jyutping: gwaa3, rule_ids: [SFP-gwaa], gloss: "uncertainty", my: "18.3.4"}
+  - {hanzi: 吖, jyutping: aa1, rule_ids: [SFP-aa1], gloss: "soft request", my: "18.3.3"}
+  - {hanzi: 噃, jyutping: bo3, rule_ids: [SFP-bo], gloss: "reminder", my: "18.3.2"}
+  - {hanzi: 咋, jyutping: zaa3, rule_ids: [SFP-zaa], gloss: "only this much", my: "18.3.6"}
+  - {hanzi: 啫, jyutping: ze1, rule_ids: [SFP-ze], gloss: "downplaying", my: "18.3.6"}
+  - {hanzi: 添, jyutping: tim1, rule_ids: [SFP-tim], gloss: "in addition", my: "18.3.6"}
+  - {hanzi: 之嘛, jyutping: [zi1, maa3], rule_ids: [SFP-zimaa], gloss: "that's all", my: "18.3.6"}
+  - {hanzi: 嘛, jyutping: maa3, rule_ids: [SFP-maa], gloss: "of course", my: "18.3.2"}
+  - {hanzi: 罷, jyutping: baa3, rule_ids: [SFP-baa], gloss: "resignation, suggestion", my: "18.3.3"}

@@ -1,0 +1,65 @@
+\chapter{Relative and noun-modifying clauses}
+
+A clause can modify a noun. The usual linker is 嘅. Longer modifiers leave
+嘅 as its own word; short modifiers swallow it. That distinction is a
+spacing rule and a rule id, and in both cases only 嘅 is converted.
+\mysec{15}
+
+\begin{enginebox}
+\engine{GE-mod} joins 嘅 to a short adjective or verb-aspect modifier.
+\engine{GE-rel} leaves 嘅 as its own word after a clause. \engine{GE-poss-noun}
+is the same character after a plain noun. \engine{GE-final} is the
+sentence-final use. All four spell \textit{ge3} and are converted. A
+classifier relative with no 嘅 converts nothing.
+\end{enginebox}
+
+\section{Restrictive and non-restrictive}
+\mysec{15.1}
+
+Cantonese does not mark non-restrictive relatives with a different
+particle. A modifier with 嘅 is restrictive in the ordinary case. We do not
+invent a second linker. Commas and topic structure do the work that English
+commas do, and those commas are punctuation.
+
+\section{Relative clauses with 嘅}
+\mysec{15.2}
+
+If the material before 嘅 is only an adjective, or a verb plus aspect, 嘅
+joins and the rule is \engine{GE-mod}: 食咗嘅飯. If the material is a longer
+clause, 嘅 is its own word and the rule is \engine{GE-rel}: 讀哲學嘅學生.
+The test used in the tagger is local. A verb immediately before 嘅, or a
+verb before the noun that immediately precedes 嘅, points to
+\engine{GE-rel}. A lone noun before 嘅 points to \engine{GE-poss-noun}.
+Both rules spell \textit{ge3}.
+
+The examples for these rules are in Chapter~\ref{ch:noun}.
+
+\section{Relatives with a classifier}
+\mysec{15.3}
+
+A classifier can link a modifier to a noun without 嘅: 我本書, and also
+some clausal modifiers. Where there is no 嘅, there is nothing for these
+rules to convert. The classifier stays in characters.
+
+\section{Resumptive pronouns}
+\mysec{15.4}
+
+A relative clause may contain a pronoun that resumes the head noun. The
+pronoun is tagged as a pronoun and is not converted. It does not change the
+rule on 嘅.
+
+\section{Attributive clauses}
+\mysec{15.5}
+
+Attributive clauses that are not strictly relative, for example a clause
+that characterises a situation noun, still use 嘅 when they use a linker at
+all. We do not add a separate rule. \engine{GE-rel} covers them.
+
+\section{Free relatives}
+\mysec{15.6}
+
+A free relative has no external head, or the head is 嘅 itself in a
+nominalisation: 佢講嘅 ``what he said.'' If 嘅 is final in the noun phrase
+and a sentence boundary follows, the tagger may call it \engine{GE-final}
+instead of \engine{GE-rel}. The syllable does not change. Nominalised
+嘅 and sentence-final 嘅 are both structural and both converted.

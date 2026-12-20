@@ -1,0 +1,8 @@
+category: negator
+my: "13"
+entries:
+  - {hanzi: 唔, jyutping: m4, rule_ids: [NEG-m], gloss: "not", my: "13.3"}
+  - {hanzi: 不, jyutping: bat1, rule_ids: [NEG-bat], gloss: "not (literary)", my: "13.1"}
+  - {hanzi: 冇, jyutping: mou5, rule_ids: [NEG-mou], gloss: "have not, there is not", my: "13.3"}
+  - {hanzi: 未, jyutping: mei6, rule_ids: [NEG-mei], gloss: "not yet", my: "17.1.4"}
+  - {hanzi: 咪, jyutping: mai6, rule_ids: [NEG-mai], gloss: "isn't it, then don't", my: "17.1.6"}

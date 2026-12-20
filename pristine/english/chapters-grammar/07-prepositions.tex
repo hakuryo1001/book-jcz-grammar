@@ -1,0 +1,67 @@
+\chapter{Prepositions and location}
+
+What English treats as prepositions, Cantonese largely treats as coverbs and
+as localizers after the noun. The default policy records them and does not
+convert them. \mysec{7}
+
+\section{Location}
+\mysec{7.1}
+
+A place phrase is often a coverb plus a noun plus a localizer: 喺 屋 入面.
+喺 is \engine{COV-hai}. 入面 is a localizer. 嘅 between a localizer and a
+following noun, as in 入面嘅, is \engine{GE-loc} and is converted. The
+localizer and the noun stay in characters.
+
+\subsection{Coverbs and localizers}
+\mysec{7.1.1}
+
+The coverb introduces the phrase. The localizer says which side of the
+reference object is meant. Both are closed lists in the lexicon. The lists
+are short on purpose. A rare localizer that we have not entered stays
+content, and 嘅 after it will not receive \engine{GE-loc}; it will fall
+through to the noun or relative rule, which still converts 嘅 and still
+spells \textit{ge3}.
+
+\input{chapters-grammar/generated/lex-coverb.tex}
+\input{chapters-grammar/generated/lex-localizer.tex}
+
+\subsection{Distance and movement}
+\mysec{7.1.2}
+
+Distance and movement are mostly content verbs and localizers: 近, 遠, 過.
+過 here may be the verb ``to cross.'' If it is the whole word, the rule is
+\engine{GWO-verb} and it is not converted. If it is the comparative or the
+experiential suffix, Chapter~\ref{ch:aspect} applies.
+
+\subsection{Direction}
+\mysec{7.1.3}
+
+Direction of motion is also expressed by the particles in
+Chapter~\ref{ch:aspect}: 入嚟, 出嚟, 上去. Those are converted. A content noun of
+direction, such as 東, is not.
+
+\subsection{Placement}
+\mysec{7.1.4}
+
+Verbs of placement take a location phrase with 喺. The verb is content. 喺
+is a coverb and stays in characters under the default policy.
+
+\section{Non-spatial relations}
+\mysec{7.2}
+
+\subsection{Coverbs}
+\mysec{7.2.1}
+
+同 can mean ``with,'' ``and,'' or ``for.'' 對 is ``towards.'' 由 is
+``from'' or the passive agent in some sentences. 畀 and 俾 introduce a
+recipient or an agent. 將 marks a disposed object. All of these are
+category \texttt{coverb}. They are tagged when they are the whole word.
+Inside a compound they are not peeled out.
+
+\subsection{Non-spatial localizers}
+\mysec{7.2.2}
+
+Some localizers are temporal or abstract: 之前, 之後, 之外. They are not
+all in the lexicon. 之前 is content. If a later revision adds them, the
+category should be \texttt{localizer} so that 嘅 can join, and the default
+policy should still leave the localizer in characters.

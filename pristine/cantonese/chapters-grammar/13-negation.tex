@@ -1,0 +1,49 @@
+\chapter{否定}
+\label{ch:negation}
+
+否定詞會轉換。被否定嘅詞唔轉換，除非嗰個詞本身係助詞或者繫詞。\mysec{13}
+
+\section{詞彙否定}
+\mysec{13.1}
+
+有啲否定意思自己係一個詞。不 係文言否定詞，\textit{bat1}，規則
+\engine{NEG-bat}。佢喺口語入面冇 唔 咁常見，但係出現喺 不可能 同夾雜嘅
+書面粵語入面。佢貼住形容詞或者助動詞嘅時候會轉換，詞幹留住。
+
+\section{形容詞否定}
+\mysec{13.2}
+
+唔 喺形容詞前面貼住佢：唔清楚 係一個詞。唔 係 \engine{NEG-m}，\textit{m4}。
+形容詞係實詞。呢個包括 唔 加程度詞加形容詞，只要切分器將佢哋交成一個修飾語。
+我哋關心嘅測試係：唔 知道 保持兩個詞，因為 知道 係動詞，而 唔清楚 係一個詞。
+
+\section{動詞否定}
+\mysec{13.3}
+
+唔 喺動詞前面係獨立嘅一個詞，仍然係 \engine{NEG-m}。冇 喺動詞前面否定領屬
+或者完成咗嘅謂語，\engine{NEG-mou}，\textit{mou5}。未 係「未」，
+\engine{NEG-mei}，\textit{mei6}。咪 係融合嘅否定繫詞或者附加問形式，
+\engine{NEG-mai}，\textit{mai6}。呢啲都唔取代體；佢哋企喺否定詞嘅位置，
+即係動詞前面。
+
+\input{../english/chapters-grammar/generated/lex-negator.tex}
+\input{../english/chapters-grammar/generated/ex-negation.tex}
+
+\section{無定否定}
+\mysec{13.4}
+
+「一個都冇」通常係 唔 或者 冇 加疑問詞：冇乜嘢、唔去邊度。否定詞會轉換。
+疑問詞係範疇 \texttt{question}，預設唔轉換。見第~\ref{ch:questions}~章。
+
+\section{雙重否定}
+\mysec{13.5}
+
+一個子句入面兩個否定詞，好似 唔係冇，只要每一個係列出嚟嘅否定詞或者繫詞，
+就各自轉換。引擎唔喺邏輯上抵消佢哋。拼法係局部嘅。
+
+\section{否定疑問結構}
+\mysec{13.6}
+
+疑問詞喺否定下面可以表示無定，「任何嘢」，而唔係問句。疑問詞仍然標成疑問詞，
+仍然唔轉換。咩 讀成「咩」係 \engine{WH-me}，音節 \textit{mat1}，唔係句末
+助詞讀音 \textit{me1}。位置決定：名詞前面，咩 係「咩」；子句結尾，咩 係助詞。

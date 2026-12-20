@@ -1,0 +1,102 @@
+# Example sentences. tools/gen_tables.py turns these into LaTeX.
+# The glosses are ours. They are not taken from Matthews and Yip.
+- chapter: aspect
+  canto: "佢食咗飯。"
+  gloss: "S/he has eaten."
+  rule: ASP-zo
+- chapter: aspect
+  canto: "我讀緊書。"
+  gloss: "I am reading."
+  rule: ASP-gan
+- chapter: aspect
+  canto: "你睇住佢。"
+  gloss: "You keep an eye on him."
+  rule: ASP-zyu
+- chapter: aspect
+  canto: "我食過飯。"
+  gloss: "I have eaten (at some point)."
+  rule: ASP-gwo
+- chapter: aspect
+  canto: "佢高過我。"
+  gloss: "S/he is taller than me."
+  rule: COMP-gwo
+- chapter: aspect
+  canto: "我用開呢隻。"
+  gloss: "I use this one as a habit."
+  rule: ASP-hoi
+- chapter: ge
+  canto: "學生嘅書"
+  gloss: "the student's book"
+  rule: GE-poss-noun
+- chapter: ge
+  canto: "我嘅書"
+  gloss: "my book"
+  rule: GE-poss-pron
+- chapter: ge
+  canto: "讀哲學嘅學生"
+  gloss: "the student who studies philosophy"
+  rule: GE-rel
+- chapter: ge
+  canto: "係咁嘅。"
+  gloss: "That's how it is."
+  rule: GE-final
+- chapter: ge
+  canto: "噉嘅話"
+  gloss: "in that case"
+  rule: GEWAA-cond
+- chapter: topic
+  canto: "邏輯呢，就係憑形式嚟保真。"
+  gloss: "Logic, now, is truth-preserving by form."
+  rule: NE-topic
+- chapter: topic
+  canto: "呢本書"
+  gloss: "this book"
+  rule: NE-dem
+- chapter: complementizer
+  canto: "重點就係話蘋果可能唔跌。"
+  gloss: "The point is that the apple might not fall."
+  rule: WAA-comp
+- chapter: negation
+  canto: "唔清楚"
+  gloss: "unclear"
+  rule: NEG-m
+- chapter: negation
+  canto: "我唔知道。"
+  gloss: "I don't know."
+  rule: NEG-m
+- chapter: negation
+  canto: "佢冇錢。"
+  gloss: "S/he has no money."
+  rule: NEG-mou
+- chapter: copula
+  canto: "佢係老師。"
+  gloss: "S/he is a teacher."
+  rule: COP-hai
+- chapter: directional
+  canto: "寫出嚟。"
+  gloss: "Write it out."
+  rule: DIR-ceotlei
+- chapter: adverb
+  canto: "具體嚟講"
+  gloss: "specifically"
+  rule: ADV-leigoeng
+- chapter: particles
+  canto: "放手嘅蘋果會跌囉。"
+  gloss: "An apple you let go will fall, obviously."
+  rule: SFP-lo
+- chapter: particles
+  canto: "食咗飯喇。"
+  gloss: "I've eaten now."
+  rule: SFP-laa
+- chapter: particles
+  canto: "噉就係邏輯後承咩？"
+  gloss: "So that is logical consequence?"
+  rule: SFP-me
+- chapter: modality
+  canto: "佢食得飯。"
+  gloss: "S/he can eat / the food is edible to them."
+  rule: DAK-pot
+- chapter: pronouns
+  canto: "我食咗飯。"
+  gloss: "I have eaten. The pronoun stays in characters."
+  rule: ASP-zo

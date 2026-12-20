@@ -1,0 +1,12 @@
+category: localizer
+my: "7.1.1"
+entries:
+  - {hanzi: 入面, jyutping: [jap6, min6], rule_ids: [LOC-jap], gloss: "inside", my: "7.1.1"}
+  - {hanzi: 出面, jyutping: [ceot1, min6], rule_ids: [LOC-ceot], gloss: "outside", my: "7.1.1"}
+  - {hanzi: 上面, jyutping: [soeng6, min6], rule_ids: [LOC-soeng], gloss: "above", my: "7.1.1"}
+  - {hanzi: 下面, jyutping: [haa6, min6], rule_ids: [LOC-haa], gloss: "below", my: "7.1.1"}
+  - {hanzi: 前面, jyutping: [cin4, min6], rule_ids: [LOC-cin], gloss: "in front", my: "7.1.1"}
+  - {hanzi: 後面, jyutping: [hau6, min6], rule_ids: [LOC-hau], gloss: "behind", my: "7.1.1"}
+  - {hanzi: 裡面, jyutping: [leoi5, min6], rule_ids: [LOC-leoi], gloss: "inside", my: "7.1.1"}
+  - {hanzi: 裏面, jyutping: [leoi5, min6], rule_ids: [LOC-leoi2], gloss: "inside", my: "7.1.1"}
+  - {hanzi: 中間, jyutping: [zung1, gaan1], rule_ids: [LOC-zung], gloss: "in the middle", my: "7.1.1"}

@@ -1,0 +1,12 @@
+category: pronoun
+my: "5.1"
+entries:
+  - {hanzi: 我, jyutping: ngo5, rule_ids: [PRO-ngo], gloss: "I, me", my: "5.1"}
+  - {hanzi: 你, jyutping: nei5, rule_ids: [PRO-nei], gloss: "you", my: "5.1"}
+  - {hanzi: 佢, jyutping: keoi5, rule_ids: [PRO-keoi], gloss: "he, she, it", my: "5.1.1"}
+  - {hanzi: 我哋, jyutping: [ngo5, dei6], rule_ids: [PRO-ngodei], gloss: "we", my: "5.1"}
+  - {hanzi: 你哋, jyutping: [nei5, dei6], rule_ids: [PRO-neidei], gloss: "you (plural)", my: "5.1"}
+  - {hanzi: 佢哋, jyutping: [keoi5, dei6], rule_ids: [PRO-keoidei], gloss: "they", my: "5.1"}
+  - {hanzi: 人哋, jyutping: [jan4, dei6], rule_ids: [PRO-jandei], gloss: "other people", my: "5.1"}
+  - {hanzi: 自己, jyutping: [zi6, gei2], rule_ids: [PRO-zigei], gloss: "oneself", my: "5.2.1"}
+  - {hanzi: 大家, jyutping: [daai6, gaa1], rule_ids: [PRO-daaigaa], gloss: "everyone", my: "5.3"}

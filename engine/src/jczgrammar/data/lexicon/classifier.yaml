@@ -1,0 +1,16 @@
+category: classifier
+my: "6.2"
+entries:
+  - {hanzi: 個, jyutping: go3, rule_ids: [CL-go], gloss: "general classifier", my: "6.2.3"}
+  - {hanzi: 啲, jyutping: di1, rule_ids: [CL-di], gloss: "plural, some", my: "6.2.2"}
+  - {hanzi: 本, jyutping: bun2, rule_ids: [CL-bun], gloss: "books", my: "6.2.3"}
+  - {hanzi: 隻, jyutping: zek3, rule_ids: [CL-zek], gloss: "animals, one of a pair", my: "6.2.3"}
+  - {hanzi: 條, jyutping: tiu4, rule_ids: [CL-tiu], gloss: "long objects", my: "6.2.3"}
+  - {hanzi: 間, jyutping: gaan1, rule_ids: [CL-gaan], gloss: "buildings, rooms", my: "6.2.3"}
+  - {hanzi: 位, jyutping: wai2, rule_ids: [CL-wai], gloss: "people, polite", my: "6.2.3"}
+  - {hanzi: 種, jyutping: zung2, rule_ids: [CL-zung], gloss: "kind", my: "6.2.3"}
+  - {hanzi: 次, jyutping: ci3, rule_ids: [CL-ci], gloss: "times", my: "6.2.5"}
+  - {hanzi: 張, jyutping: zoeng1, rule_ids: [CL-zoeng], gloss: "sheets", my: "6.2.3"}
+  - {hanzi: 句, jyutping: geoi3, rule_ids: [CL-geoi], gloss: "sentences", my: "6.2.3"}
+  - {hanzi: 件, jyutping: gin6, rule_ids: [CL-gin], gloss: "items, clothes", my: "6.2.3"}
+  - {hanzi: 場, jyutping: coeng4, rule_ids: [CL-coeng], gloss: "events", my: "6.2.5"}

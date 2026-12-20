@@ -1,0 +1,14 @@
+category: directional
+my: "11.3.1"
+entries:
+  - {hanzi: 出嚟, jyutping: [ceot1, lei4], rule_ids: [DIR-ceotlei], gloss: "out towards the speaker", my: "11.3.1"}
+  - {hanzi: 入嚟, jyutping: [jap6, lei4], rule_ids: [DIR-japlei], gloss: "in towards the speaker", my: "11.3.1"}
+  - {hanzi: 入去, jyutping: [jap6, heoi3], rule_ids: [DIR-japheoi], gloss: "in away from the speaker", my: "11.3.1"}
+  - {hanzi: 返嚟, jyutping: [faan1, lei4], rule_ids: [DIR-faanlei], gloss: "back towards the speaker", my: "11.3.1"}
+  - {hanzi: 返去, jyutping: [faan1, heoi3], rule_ids: [DIR-faanheoi], gloss: "back away", my: "11.3.1"}
+  - {hanzi: 上嚟, jyutping: [soeng5, lei4], rule_ids: [DIR-soenglei], gloss: "up towards the speaker", my: "11.3.1"}
+  - {hanzi: 上去, jyutping: [soeng5, heoi3], rule_ids: [DIR-soengheoi], gloss: "up away", my: "11.3.1"}
+  - {hanzi: 落嚟, jyutping: [lok6, lei4], rule_ids: [DIR-loklei], gloss: "down towards the speaker", my: "11.3.1"}
+  - {hanzi: 落去, jyutping: [lok6, heoi3], rule_ids: [DIR-lokheoi], gloss: "down away", my: "11.3.1"}
+  - {hanzi: 過嚟, jyutping: [gwo3, lei4], rule_ids: [DIR-gwolei], gloss: "over towards the speaker", my: "11.3.1"}
+  - {hanzi: 嚟, jyutping: lei4, rule_ids: [DIR-lei], gloss: "towards the speaker", my: "11.3.1"}

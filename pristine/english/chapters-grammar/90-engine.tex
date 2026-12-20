@@ -1,0 +1,56 @@
+\chapter{The conversion engine}
+\label{ch:engine}
+
+This chapter is not part of Matthews and Yip's plan. It is the contract
+between the grammar and the program in \texttt{engine/}.
+
+\section{What is converted}
+
+A morpheme is converted when its category is listed in
+\texttt{data/policy.yaml} and the lexicon has a Jyutping reading for it.
+Content words are never converted, even if a user adds a category named
+\texttt{content}. The default list is: sentence particles, aspect markers,
+structural particles, the topic marker, the complementizer, negators, the
+copula, the comparative, directionals, and the viewpoint ending 嚟講.
+
+Pronouns, demonstratives, classifiers, question words, coverbs, and
+localizers are tagged and left in characters. Passing
+\texttt{--categories} replaces the default list for one run.
+
+\section{What a rule id is}
+
+A rule id names one decision. \engine{ASP-zo} is ``this morpheme is the
+perfective marker.'' \engine{NE-topic} and \engine{NE-dem} are the two
+decisions for the character 呢. The id is printed by \texttt{jczg parse},
+written in the lexicon, and cited in the chapter that describes the
+construction. The composed spelling depends on the Jyutping, not on the id.
+Two rules can share a spelling, as experiential and comparative 過 do, and
+still be different rules.
+
+\section{Pipeline}
+
+The program masks LaTeX, so mathematics and citations are not segmented. It segments the Cantonese with PyCantonese, locks glossary terms
+when a glossary is present, and joins the particles described in this book
+to their hosts. It then labels each morpheme. Conversion replaces the
+morpheme's characters with one Jyutcitzi block per syllable. Spaces stay
+where the segmenter put them. Inside 食咗 there is no space.
+
+The default block is \texttt{to\_johab}: the private-use letters of the
+syllable joined into one composed form. \texttt{--mode johab\_linear}
+writes the letters in a row. \texttt{--segment-only} spaces the text and
+converts nothing.
+
+\section{Keeping the book and the program together}
+
+The tables earlier in the book are generated from the lexicon.
+Run \texttt{gen\_tables.py} after an edit, then recompile. A rule that appears in a
+chapter and not in the lexicon, or the reverse, is a bug. The tests in
+\texttt{engine/tests} lock the context rules for 呢, 嘅, 住, 過, 話, and 得.
+
+\section{Lifting the engine out}
+
+\texttt{engine/} has its own project file. The dependency on \texttt{jczspec}
+is a path to the Jyutcitzi encoder. A copy of this directory can become its
+own repository by pointing that path at the encoder's repository. The
+grammar book can stay behind. The lexicon YAML is the piece that has to
+move with the code, because the program does not read the \LaTeX.

@@ -1,0 +1,10 @@
+% Shared page geometry for the English and Cantonese editions.
+% Matches the source PDF (US Letter, ~39mm side margins). Page numbers stay
+% in the footer; the original puts them in the running head, which we omit.
+\usepackage[letterpaper,
+  left=39mm, right=39mm,
+  top=45mm, bottom=40mm,
+  headheight=0pt, headsep=0pt,
+  footskip=15mm]{geometry}
+% fancyhdr draws a rule under an empty header. These books have no running head.
+\AtBeginDocument{\renewcommand{\headrulewidth}{0pt}}

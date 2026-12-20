@@ -1,0 +1,70 @@
+\chapter{Syntactic categories}
+\label{ch:categories}
+
+The tagger's categories are a practical subset of the parts of speech. They
+exist so a policy file can say ``convert these, leave those.'' \mysec{3.1}
+
+\section{Verbs and adjectives}
+\mysec{3.1.1}
+
+Adjectives behave like verbs: they can be predicates without 係, and they
+take aspect and the comparative. 高過我 has an adjective host and the
+comparative particle. The engine calls the host content and the particle
+\engine{COMP-gwo}. A verb host with the same 過 is experiential,
+\engine{ASP-gwo}. The stem is never converted in either case.
+
+\section{Verbs and auxiliaries}
+\mysec{3.1.2}
+
+Auxiliaries such as 可以, 會, 想 stay content words. They are not in the
+particle lexicon. 可能 before 嘅 is treated as a modifier so that 可能嘅
+joins, which is a spacing decision, not a conversion of 可能.
+
+\section{Coverbs}
+\mysec{3.1.3}
+
+Coverbs are verbs that also introduce a phrase: 喺, 同, 對, 由, 畀, 將.
+They are in the lexicon as category \texttt{coverb} and are not converted
+by the default policy. Turning the policy on would spell them in Jyutcitzi
+without changing the segmenter. \mysec{7.2.1}
+
+\section{Localizers}
+\mysec{3.1.4}
+
+Localizers sit after a noun: 入面, 上面, 中間. They are listed so that 嘅
+after one of them can be given the rule \engine{GE-loc}. The localizer
+itself stays in characters.
+
+\section{Classifiers}
+\mysec{3.1.5}
+
+Classifiers are tagged when they follow a number or a demonstrative, and 啲
+is tagged whenever it is its own word. The default policy does not convert
+them. They matter because 呢 before a classifier is the demonstrative
+``this,'' not the topic marker.
+
+\section{Adverbs}
+\mysec{3.1.6}
+
+Most adverbs are content words. Two grammatical endings are not: 嚟講, the
+viewpoint ending, and the degree words 咁 and 噉, which are structural
+particles. 一陣先 is joined by the segmenter and left as content, because
+it is a fixed adverb rather than an inflection.
+
+\section{Verbal and sentence particles}
+\mysec{3.1.7}
+
+This is the core of the converter. Verbal particles are the aspect markers
+and the directional and quantifying endings in Chapter~\ref{ch:aspect}.
+Sentence particles are the words that close a clause, in
+Chapter~\ref{ch:particles}. Both categories are converted by default. The
+difference is position: a verbal particle is bound to the verb, with no
+space, and a sentence particle is its own word before the punctuation.
+
+\section{Conjunctions}
+\mysec{3.1.8}
+
+但係, 唔係, and 就係 are single words in the spacing. Inside them, 係 is
+still the copula and is converted, and 唔 is still the negator. 但 and 就
+stay in characters. The rule ids are \engine{CONJ-daan}, \engine{ADV-zau},
+\engine{NEG-m}, and \engine{COP-hai}.

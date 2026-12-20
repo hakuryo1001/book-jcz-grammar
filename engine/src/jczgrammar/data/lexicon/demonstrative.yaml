@@ -1,0 +1,5 @@
+category: demonstrative
+my: "6.1.2"
+entries:
+  - {hanzi: 呢, jyutping: ni1, rule_ids: [NE-dem], gloss: "this", my: "6.1.2"}
+  - {hanzi: 嗰, jyutping: go2, rule_ids: [DEM-go], gloss: "that", my: "6.1.2"}

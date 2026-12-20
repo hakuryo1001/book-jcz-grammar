@@ -1,0 +1,37 @@
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+This is a working grammar of spoken Hong Kong Cantonese, written so that a
+parser can cite it. The chapter plan follows Stephen Matthews and Virginia
+Yip, \emph{Cantonese: A Comprehensive Grammar}, second edition: the same
+succession of topics, and a section number after each heading so a rule in
+the engine can point at a place in that book. The sentences, the
+explanations, and the tables are ours. Nothing here is a transcription of
+their text. Where the scan we worked from left a contents line hard to read,
+the heading in this book names the construction in our own words and still
+carries their section number.
+
+The practical aim is narrower than a full reference grammar. We want to know
+which pieces of a Cantonese sentence are grammatical particles or verbal
+endings, and which pieces are ordinary words. The engine spaces the words,
+then rewrites only the first group into Jyutcitzi. Nouns, verb stems, and
+adjectives stay in Chinese characters. A joined word such as 食咗 keeps 食
+and changes 咗.
+
+Jyutcitzi has two writings of the same letters. The default, called
+\emph{johab} in the engine, joins the private-use letters of a syllable into
+one composed block. The other, \emph{johab\_linear}, sets those letters in a
+row as ordinary characters. Examples in this book show both. The composed
+line is wrapped in the Jyutcitzi font; the linear line can be read in an
+ordinary Chinese font.
+
+The lexicon that drives the engine is also the source of the tables. Do not
+edit a table by hand. Change the YAML under \texttt{engine/src/jczgrammar/data}
+and run \texttt{tools/gen\_tables.py}. A rule id such as \engine{ASP-zo} is
+the same string in the table, in the example, and in the parser's output.
+
+The older Cantonese notes in \texttt{translation/wiki/} are the first
+statement of the spacing rules: sentence particles, the topic marker 呢, the
+complementizer 話, the four uses of 嘅, and the verbal endings. Those notes
+are in Cantonese. This book restates them in English and extends them along
+the chapter plan above.
